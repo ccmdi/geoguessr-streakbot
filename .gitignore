@@ -1,7 +1,4 @@
+target/
 .env
-panos/*.json
-__pycache__/
 *.db
-*.log
-*.pem
-venv/
+*.log*

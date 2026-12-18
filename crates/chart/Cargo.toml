@@ -1,0 +1,17 @@
+[package]
+name = "streakbot-chart"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+ab_glyph = "0.2"
+chrono.workspace = true
+streakbot-core.workspace = true
+image.workspace = true
+plotters.workspace = true
+rustybuzz = "0.20"
+thiserror.workspace = true
+tiny-skia.workspace = true
+unicode-normalization = "0.1"

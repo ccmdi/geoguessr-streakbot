@@ -1,0 +1,28 @@
+[package]
+name = "streakbot"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+streakbot-core.workspace = true
+streakbot-geo.workspace = true
+streakbot-store.workspace = true
+streakbot-chart.workspace = true
+streakbot-macros.workspace = true
+streakbot-net.workspace = true
+inventory = "0.3"
+poise = "0.7"
+tokio = { workspace = true, features = ["signal"] }
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tracing-appender = "0.2"
+dotenvy = "0.15"
+futures = "0.3"
+reqwest.workspace = true
+
+[dev-dependencies]
+bytes.workspace = true

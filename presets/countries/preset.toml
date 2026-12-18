@@ -1,0 +1,9 @@
+level = "country"
+
+[wording]
+title = "Country Streaks"
+listing = "Countries"
+
+[wording.noun]
+one = "country"
+many = "countries"

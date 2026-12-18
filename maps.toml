@@ -1,0 +1,977 @@
+default = "An Arbitrary Russia"
+
+[[map]]
+id = "62e309bfac02fca31aa404b8"
+name = "A Balanced Russia"
+aliases = ["abr", "balanced", "balanced russia"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+board = "russia"
+threshold = 16000
+
+[[map]]
+id = "645fee824b5a2a4652553378"
+name = "An Arbitrary Russia"
+aliases = ["aar", "arbitrary", "arbitrary russia"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+board = "russia"
+threshold = 16000
+
+[[map]]
+id = "65ce73b83267cf12aae3b604"
+name = "A Yandex Russia"
+aliases = ["yandex"]
+provider = "yandex"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+threshold = 16000
+
+[[map]]
+id = "670c1e9bdd6409a6fc93c8f5"
+name = "Terminus Russia"
+aliases = ["terminus"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+threshold = 16000
+
+[[map]]
+id = "66b38f6fb3037e617ba8b698"
+name = "Urban Russia"
+aliases = ["urban"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+threshold = 16000
+
+[[map]]
+id = "66354fd3a7576ac754bcefb5"
+name = "AI Degenerated Russia"
+aliases = ["degenerated", "aidr"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+threshold = 16000
+
+[[map]]
+id = "6646571b7277dfce4b4f80f5"
+name = "An Arbitrary Russia (sky only)"
+aliases = ["sky", "aar sky"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+threshold = 16000
+
+[[map]]
+id = "644fc1e0385ec9758e0f28f5"
+name = "An Arbitrary Rural Russia"
+aliases = ["rural", "aaru"]
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/russia.jpg"
+board = "russia"
+threshold = 16000
+
+[[map]]
+id = "68dad8a1000ba2a26873cebd"
+name = "An Extensive Adygea"
+region = "RU-AD"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/adygea.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dad8a4033ee8f7b296bcd4"
+name = "An Extensive Gorno-Altai"
+region = "RU-AL"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/gorno-altai.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dad8a96379a3cf0fe7677d"
+name = "An Extensive Altai"
+region = "RU-ALT"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/altai.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadbc5c401a35b6cb2ee88"
+name = "An Extensive Amur"
+region = "RU-AMU"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/amur.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadbcfc401a35b6cb2eebf"
+name = "An Extensive Arkhangelsk"
+region = "RU-ARK"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/arkhangelsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadbd4b673b591bb45988e"
+name = "An Extensive Astrakhan"
+region = "RU-AST"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/astrakhan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadbde20254435c6f55e16"
+name = "An Extensive Bashkortostan"
+region = "RU-BA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/bashkortostan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadbf3e90416a7a44baf26"
+name = "An Extensive Belgorod"
+region = "RU-BEL"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/belgorod.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc01aa4669e768456ba6"
+name = "An Extensive Bryansk"
+region = "RU-BRY"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/bryansk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc0c7a1625345d653c78"
+name = "An Extensive Buryatia"
+region = "RU-BU"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/buryatia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc102774070f4ffbbe65"
+name = "An Extensive Chechnya"
+region = "RU-CE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/chechnya.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc297a1625345d653cfe"
+name = "An Extensive Chelyabinsk"
+region = "RU-CHE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/chelyabinsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc2ee90416a7a44bb034"
+name = "An Extensive Chuvashia"
+region = "RU-CU"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/chuvashia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc32c401a35b6cb2f025"
+name = "An Extensive Dagestan"
+region = "RU-DA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/dagestan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc348710fb4a48e851d5"
+name = "An Extensive Ingushetia"
+region = "RU-IN"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/ingushetia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc3b454dce59f3a682fe"
+name = "An Extensive Irkutsk"
+region = "RU-IRK"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/irkutsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc40454dce59f3a6832c"
+name = "An Extensive Ivanovo"
+region = "RU-IVA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/ivanovo.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc42d20e1d5302434d7b"
+name = "An Extensive Kamchatka"
+region = "RU-KAM"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kamchatka.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc45e90416a7a44bb089"
+name = "An Extensive Kabardino-Balkaria"
+region = "RU-KB"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kabardino-balkaria.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc47e90416a7a44bb098"
+name = "An Extensive Karachay-Cherkessia"
+region = "RU-KC"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/karachay-cherkessia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc6a2774070f4ffbbfda"
+name = "An Extensive Krasnodar"
+region = "RU-KDA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/krasnodar.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc748710fb4a48e85307"
+name = "An Extensive Kemerovo"
+region = "RU-KEM"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kemerovo.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc7bb673b591bb459b5f"
+name = "An Extensive Kaliningrad"
+region = "RU-KGD"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kaliningrad.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc7e6379a3cf0fe779af"
+name = "An Extensive Kurgan"
+region = "RU-KGN"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kurgan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc82000ba2a26873dfaf"
+name = "An Extensive Khabarovsk"
+region = "RU-KHA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/khabarovsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc8b8710fb4a48e85369"
+name = "An Extensive Yugoria"
+region = "RU-KHM"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/yugoria.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc8f042abfd9255e1ada"
+name = "An Extensive Kirov"
+region = "RU-KIR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kirov.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc92e90416a7a44bb1b1"
+name = "An Extensive Khakassia"
+region = "RU-KK"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/khakassia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc9420254435c6f56103"
+name = "An Extensive Kalmykia"
+region = "RU-KL"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kalmykia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc99e90416a7a44bb1d2"
+name = "An Extensive Kaluga"
+region = "RU-KLU"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kaluga.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadc9f20254435c6f56150"
+name = "An Extensive Komi"
+region = "RU-KO"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/komi.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadca2000ba2a26873e03c"
+name = "An Extensive Kostroma"
+region = "RU-KOS"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kostroma.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadca8c401a35b6cb2f216"
+name = "An Extensive Karelia"
+region = "RU-KR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/karelia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadcac454dce59f3a6856b"
+name = "An Extensive Kursk"
+region = "RU-KRS"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/kursk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadcb3b673b591bb459c6b"
+name = "An Extensive Krasnoyarsk"
+region = "RU-KYA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/krasnoyarsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadcd2e90416a7a44bb2c4"
+name = "An Extensive Leningrad"
+region = "RU-LEN"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/leningrad.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadcdae90416a7a44bb2db"
+name = "An Extensive Lipetsk"
+region = "RU-LIP"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/lipetsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadcdd8710fb4a48e854c4"
+name = "An Extensive Magadan"
+region = "RU-MAG"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/magadan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadcdf20254435c6f56239"
+name = "An Extensive Mari El"
+region = "RU-ME"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/mari_el.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadce2042abfd9255e1c27"
+name = "An Extensive Mordovia"
+region = "RU-MO"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/mordovia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd13000ba2a26873e209"
+name = "An Extensive Moscow"
+region = "RU-MOS"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/moscow.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd1fc401a35b6cb2f3e3"
+name = "An Extensive Moscow City"
+region = "RU-MOW"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/moscow_city.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd247a1625345d654105"
+name = "An Extensive Murmansk"
+region = "RU-MUR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/murmansk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd258710fb4a48e85621"
+name = "An Extensive Nenetsia"
+region = "RU-NEN"
+provider = "google"
+preset = "russia"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd28c401a35b6cb2f417"
+name = "An Extensive Novgorod"
+region = "RU-NGR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/novgorod.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd337a1625345d654145"
+name = "An Extensive Nizhny Novgorod"
+region = "RU-NIZ"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/nizhny_novgorod.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd3c6379a3cf0fe77cf3"
+name = "An Extensive Novosibirsk"
+region = "RU-NVS"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/novosibirsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd4cd20e1d530243520f"
+name = "An Extensive Omsk"
+region = "RU-OMS"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/omsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd53c401a35b6cb2f4d3"
+name = "An Extensive Orenburg"
+region = "RU-ORE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/orenburg.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd56aa4669e768457105"
+name = "An Extensive Oryol"
+region = "RU-ORL"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/oryol.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd5e571d628b62ccc017"
+name = "An Extensive Perm"
+region = "RU-PER"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/perm.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd647a1625345d654229"
+name = "An Extensive Penza"
+region = "RU-PNZ"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/penza.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd6b2774070f4ffbc4a3"
+name = "An Extensive Primorsky"
+region = "RU-PRI"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/primorsky.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd70454dce59f3a688a7"
+name = "An Extensive Pskov"
+region = "RU-PSK"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/pskov.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd7ec401a35b6cb2f57e"
+name = "An Extensive Rostov"
+region = "RU-ROS"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/rostov.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd848710fb4a48e857b8"
+name = "An Extensive Ryazan"
+region = "RU-RYA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/ryazan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd8c6379a3cf0fe77e4a"
+name = "An Extensive Yakutia"
+region = "RU-SA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/yakutia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd91aa4669e7684571d5"
+name = "An Extensive Sakhalin"
+region = "RU-SAK"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/sakhalin.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadd9cc401a35b6cb2f5f6"
+name = "An Extensive Samara"
+region = "RU-SAM"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/samara.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadda5000ba2a26873e455"
+name = "An Extensive Saratov"
+region = "RU-SAR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/saratov.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadda8c401a35b6cb2f61d"
+name = "An Extensive North Ossetia"
+region = "RU-SE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/north_ossetia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68daddadaa4669e76845722d"
+name = "An Extensive Smolensk"
+region = "RU-SMO"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/smolensk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68daddb58710fb4a48e85871"
+name = "An Extensive Saint Petersburg"
+region = "RU-SPE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/saint_petersburg.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68daddc0b673b591bb45a08c"
+name = "An Extensive Stavropol"
+region = "RU-STA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/stavropol.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68daddd2000ba2a26873e4d3"
+name = "An Extensive Sverdlovsk"
+region = "RU-SVE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/sverdlovsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dadde48710fb4a48e85941"
+name = "An Extensive Tatarstan"
+region = "RU-TA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tatarstan.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68daddea8710fb4a48e85951"
+name = "An Extensive Tambov"
+region = "RU-TAM"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tambov.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68daddf2d20e1d5302435481"
+name = "An Extensive Tomsk"
+region = "RU-TOM"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tomsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade01454dce59f3a68ac0"
+name = "An Extensive Tula"
+region = "RU-TUL"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tula.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade0b000ba2a26873e5a8"
+name = "An Extensive Tver"
+region = "RU-TVE"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tver.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade0de90416a7a44bb725"
+name = "An Extensive Tuva"
+region = "RU-TY"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tuva.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade147a1625345d65447f"
+name = "An Extensive Tyumen"
+region = "RU-TYU"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/tyumen.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade198710fb4a48e859e4"
+name = "An Extensive Udmurtia"
+region = "RU-UD"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/udmurtia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade1ee90416a7a44bb756"
+name = "An Extensive Ulyanovsk"
+region = "RU-ULY"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/ulyanovsk.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade272774070f4ffbc739"
+name = "An Extensive Volgograd"
+region = "RU-VGG"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/volgograd.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade31042abfd9255e215f"
+name = "An Extensive Vladimir"
+region = "RU-VLA"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/vladimir.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade352774070f4ffbc785"
+name = "An Extensive Vologda"
+region = "RU-VLG"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/vologda.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade418710fb4a48e85ab5"
+name = "An Extensive Voronezh"
+region = "RU-VOR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/voronezh.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade458710fb4a48e85abb"
+name = "An Extensive Yamalia"
+region = "RU-YAN"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/yamalia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade4dd20e1d53024355dc"
+name = "An Extensive Yaroslavl"
+region = "RU-YAR"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/yaroslavl.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade4f2774070f4ffbc7e2"
+name = "An Extensive Jewish Autonomous Oblast"
+region = "RU-YEV"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/jewish_autonomous_oblast.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"
+
+[[map]]
+id = "68dade53000ba2a26873e6e9"
+name = "An Extensive Transbaikalia"
+region = "RU-ZAB"
+provider = "google"
+preset = "russia"
+backdrop = "backdrops/transbaikalia.jpg"
+format = "game"
+threshold = 10000
+series = "extensive"

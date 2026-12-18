@@ -1,0 +1,16 @@
+[package]
+name = "streakbot-core"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+sql = ["dep:rusqlite"]
+
+[dependencies]
+toml.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+rusqlite = { workspace = true, optional = true }

@@ -1,0 +1,10 @@
+level = "subdivision"
+
+[wording]
+title = "Russia Streaks"
+link = "https://chatguessr.com/map/RUCORD"
+listing = "Russian Subdivisions"
+
+[wording.noun]
+one = "subdivision"
+many = "subdivisions"

@@ -1,0 +1,3586 @@
+[
+ {
+  "command": "stats",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice",
+     "color": 3447003,
+     "description": "**Guesses**: 199/276\n**Accuracy**: 72.1%\n**Last 100 Rounds**: 77.0%\n**Peak 100 Rounds**: 77.0%\n**5Ks**: 13\n**Best Solo Streak**: 24\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 2.24\nExpected rounds to beat WR: 3,561\nProbability you've already beaten it: 6.83%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Kaliningrad Oblast** - 6/13 (46.2%)\n**Novosibirsk Oblast** - 8/17 (47.1%)\n**Chechen Republic** - 11/20 (55.0%)\n**Perm Krai** - 13/23 (56.5%)\n**Moscow** - 13/21 (61.9%)\n**Krasnodar Krai** - 23/34 (67.6%)\n**Moscow Oblast** - 17/25 (68.0%)\n**Republic of Sakha** - 9/11 (81.8%)\n**Sverdlovsk Oblast** - 16/19 (84.2%)\n**Tver Oblast** - 12/14 (85.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 23/24 (95.8%)\n**Primorsky Krai** - 15/17 (88.2%)\n**Altai Krai** - 14/16 (87.5%)\n**Republic of Tatarstan** - 19/22 (86.4%)\n**Tver Oblast** - 12/14 (85.7%)\n**Sverdlovsk Oblast** - 16/19 (84.2%)\n**Republic of Sakha** - 9/11 (81.8%)\n**Moscow Oblast** - 17/25 (68.0%)\n**Krasnodar Krai** - 23/34 (67.6%)\n**Moscow** - 13/21 (61.9%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Moscow** mistaken for **Moscow Oblast** (8 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (7 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (6 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (6 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (5 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 60/78\n**Accuracy**: 76.9%\n**5Ks**: 2\n**Best Solo Streak**: 4\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 1.64\nExpected rounds to beat WR: 3\nProbability you've already beaten it: 100.00%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Moscow Oblast** - 1/3 (33.3%)\n**Primorsky Krai** - 1/3 (33.3%)\n**Moscow** - 3/8 (37.5%)\n**Perm Krai** - 3/5 (60.0%)\n**Kaliningrad Oblast** - 4/6 (66.7%)\n**Tver Oblast** - 4/5 (80.0%)\n**Krasnodar Krai** - 6/7 (85.7%)\n**Republic of Tatarstan** - 6/7 (85.7%)\n**Republic of Sakha** - 8/9 (88.9%)\n**Altai Krai** - 8/8 (100.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Altai Krai** - 8/8 (100.0%)\n**Republic of Dagestan** - 7/7 (100.0%)\n**Novosibirsk Oblast** - 5/5 (100.0%)\n**Sverdlovsk Oblast** - 4/4 (100.0%)\n**Republic of Sakha** - 8/9 (88.9%)\n**Krasnodar Krai** - 6/7 (85.7%)\n**Republic of Tatarstan** - 6/7 (85.7%)\n**Tver Oblast** - 4/5 (80.0%)\n**Kaliningrad Oblast** - 4/6 (66.7%)\n**Perm Krai** - 3/5 (60.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Kaliningrad Oblast** mistaken for **Tver Oblast** (2 times)\n**Moscow Oblast** mistaken for **Tver Oblast** (2 times)\n**Moscow** mistaken for **Republic of Sakha** (2 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nmpz"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice (NMPZ)",
+     "color": 3447003,
+     "description": "**Guesses**: 199/276\n**Accuracy**: 72.1%\n**Last 100 Rounds**: 77.0%\n**Peak 100 Rounds**: 77.0%\n**5Ks**: 13\n**Best Solo Streak**: 24\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 2.24\nExpected rounds to beat WR: 3,561\nProbability you've already beaten it: 6.83%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nmpz"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice (NMPZ)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Kaliningrad Oblast** - 6/13 (46.2%)\n**Novosibirsk Oblast** - 8/17 (47.1%)\n**Chechen Republic** - 11/20 (55.0%)\n**Perm Krai** - 13/23 (56.5%)\n**Moscow** - 13/21 (61.9%)\n**Krasnodar Krai** - 23/34 (67.6%)\n**Moscow Oblast** - 17/25 (68.0%)\n**Republic of Sakha** - 9/11 (81.8%)\n**Sverdlovsk Oblast** - 16/19 (84.2%)\n**Tver Oblast** - 12/14 (85.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 23/24 (95.8%)\n**Primorsky Krai** - 15/17 (88.2%)\n**Altai Krai** - 14/16 (87.5%)\n**Republic of Tatarstan** - 19/22 (86.4%)\n**Tver Oblast** - 12/14 (85.7%)\n**Sverdlovsk Oblast** - 16/19 (84.2%)\n**Republic of Sakha** - 9/11 (81.8%)\n**Moscow Oblast** - 17/25 (68.0%)\n**Krasnodar Krai** - 23/34 (67.6%)\n**Moscow** - 13/21 (61.9%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Moscow** mistaken for **Moscow Oblast** (8 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (7 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (6 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (6 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (5 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 140/199\n**Accuracy**: 70.4%\n**Last 100 Rounds**: 77.0%\n**Peak 100 Rounds**: 77.0%\n**5Ks**: 5\n**Best Solo Streak**: 24\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 2.51\nExpected rounds to beat WR: 6,466\nProbability you've already beaten it: 2.67%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Kaliningrad Oblast** - 3/8 (37.5%)\n**Novosibirsk Oblast** - 6/14 (42.9%)\n**Chechen Republic** - 10/18 (55.6%)\n**Krasnodar Krai** - 16/26 (61.5%)\n**Moscow** - 10/16 (62.5%)\n**Perm Krai** - 9/14 (64.3%)\n**Moscow Oblast** - 14/20 (70.0%)\n**Republic of Sakha** - 5/7 (71.4%)\n**Tver Oblast** - 8/10 (80.0%)\n**Sverdlovsk Oblast** - 6/7 (85.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 14/15 (93.3%)\n**Altai Krai** - 12/13 (92.3%)\n**Republic of Tatarstan** - 14/16 (87.5%)\n**Primorsky Krai** - 13/15 (86.7%)\n**Sverdlovsk Oblast** - 6/7 (85.7%)\n**Tver Oblast** - 8/10 (80.0%)\n**Republic of Sakha** - 5/7 (71.4%)\n**Moscow Oblast** - 14/20 (70.0%)\n**Perm Krai** - 9/14 (64.3%)\n**Moscow** - 10/16 (62.5%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Chechen Republic** mistaken for **Republic of Dagestan** (6 times)\n**Moscow** mistaken for **Moscow Oblast** (6 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (5 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (5 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:abr",
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice - A Balanced Russia (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 21/25\n**Accuracy**: 84.0%\n**5Ks**: 2\n**Best Solo Streak**: 2\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.25\nExpected rounds to beat WR: 1\nProbability you've already beaten it: 100.00%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:abr",
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice - A Balanced Russia (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Kaliningrad Oblast** - 2/3 (66.7%)\n**Republic of Sakha** - 5/5 (100.0%)\n**Altai Krai** - 3/3 (100.0%)\n**Republic of Tatarstan** - 3/3 (100.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Sakha** - 5/5 (100.0%)\n**Altai Krai** - 3/3 (100.0%)\n**Republic of Tatarstan** - 3/3 (100.0%)\n**Kaliningrad Oblast** - 2/3 (66.7%)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "MAP:Rural"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice - An Arbitrary Rural Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 3/5\n**Accuracy**: 60.0%\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 3\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 4\nProbability you've already beaten it: 51.81%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "MAP:Rural"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 60/78\n**Accuracy**: 76.9%\n**5Ks**: 2\n**Best Solo Streak**: 4\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 1.64\nExpected rounds to beat WR: 3\nProbability you've already beaten it: 100.00%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Moscow Oblast** - 1/3 (33.3%)\n**Primorsky Krai** - 1/3 (33.3%)\n**Moscow** - 3/8 (37.5%)\n**Perm Krai** - 3/5 (60.0%)\n**Kaliningrad Oblast** - 4/6 (66.7%)\n**Tver Oblast** - 4/5 (80.0%)\n**Krasnodar Krai** - 6/7 (85.7%)\n**Republic of Tatarstan** - 6/7 (85.7%)\n**Republic of Sakha** - 8/9 (88.9%)\n**Altai Krai** - 8/8 (100.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Altai Krai** - 8/8 (100.0%)\n**Republic of Dagestan** - 7/7 (100.0%)\n**Novosibirsk Oblast** - 5/5 (100.0%)\n**Sverdlovsk Oblast** - 4/4 (100.0%)\n**Republic of Sakha** - 8/9 (88.9%)\n**Krasnodar Krai** - 6/7 (85.7%)\n**Republic of Tatarstan** - 6/7 (85.7%)\n**Tver Oblast** - 4/5 (80.0%)\n**Kaliningrad Oblast** - 4/6 (66.7%)\n**Perm Krai** - 3/5 (60.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Kaliningrad Oblast** mistaken for **Tver Oblast** (2 times)\n**Moscow Oblast** mistaken for **Tver Oblast** (2 times)\n**Moscow** mistaken for **Republic of Sakha** (2 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "aar",
+   "x"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 140/199\n**Accuracy**: 70.4%\n**Last 100 Rounds**: 77.0%\n**Peak 100 Rounds**: 77.0%\n**5Ks**: 5\n**Best Solo Streak**: 24\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 2.51\nExpected rounds to beat WR: 6,466\nProbability you've already beaten it: 2.67%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "aar",
+   "x"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Kaliningrad Oblast** - 3/8 (37.5%)\n**Novosibirsk Oblast** - 6/14 (42.9%)\n**Chechen Republic** - 10/18 (55.6%)\n**Krasnodar Krai** - 16/26 (61.5%)\n**Moscow** - 10/16 (62.5%)\n**Perm Krai** - 9/14 (64.3%)\n**Moscow Oblast** - 14/20 (70.0%)\n**Republic of Sakha** - 5/7 (71.4%)\n**Tver Oblast** - 8/10 (80.0%)\n**Sverdlovsk Oblast** - 6/7 (85.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 14/15 (93.3%)\n**Altai Krai** - 12/13 (92.3%)\n**Republic of Tatarstan** - 14/16 (87.5%)\n**Primorsky Krai** - 13/15 (86.7%)\n**Sverdlovsk Oblast** - 6/7 (85.7%)\n**Tver Oblast** - 8/10 (80.0%)\n**Republic of Sakha** - 5/7 (71.4%)\n**Moscow Oblast** - 14/20 (70.0%)\n**Perm Krai** - 9/14 (64.3%)\n**Moscow** - 10/16 (62.5%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Chechen Republic** mistaken for **Republic of Dagestan** (6 times)\n**Moscow** mistaken for **Moscow Oblast** (6 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (5 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (5 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:balanced russia"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Alice - A Balanced Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 56/72\n**Accuracy**: 77.8%\n**5Ks**: 8\n**Best Solo Streak**: 5\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.71\nExpected rounds to beat WR: 4\nProbability you've already beaten it: 100.00%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:balanced russia"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Alice - A Balanced Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Perm Krai** - 3/8 (37.5%)\n**Kaliningrad Oblast** - 3/5 (60.0%)\n**Moscow** - 3/5 (60.0%)\n**Novosibirsk Oblast** - 2/3 (66.7%)\n**Moscow Oblast** - 3/4 (75.0%)\n**Republic of Tatarstan** - 4/5 (80.0%)\n**Sverdlovsk Oblast** - 10/12 (83.3%)\n**Krasnodar Krai** - 7/8 (87.5%)\n**Republic of Dagestan** - 9/9 (100.0%)\n**Republic of Sakha** - 4/4 (100.0%)\n**Tver Oblast** - 4/4 (100.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 9/9 (100.0%)\n**Republic of Sakha** - 4/4 (100.0%)\n**Tver Oblast** - 4/4 (100.0%)\n**Krasnodar Krai** - 7/8 (87.5%)\n**Sverdlovsk Oblast** - 10/12 (83.3%)\n**Republic of Tatarstan** - 4/5 (80.0%)\n**Moscow Oblast** - 3/4 (75.0%)\n**Novosibirsk Oblast** - 2/3 (66.7%)\n**Kaliningrad Oblast** - 3/5 (60.0%)\n**Moscow** - 3/5 (60.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Kaliningrad Oblast** mistaken for **Tver Oblast** (2 times)\n**Moscow** mistaken for **Moscow Oblast** (2 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:atlantis"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:atlantis"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:moving"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:moving"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Bob",
+     "color": 3447003,
+     "description": "**Guesses**: 63/120\n**Accuracy**: 52.5%\n**Last 100 Rounds**: 51.0%\n**Peak 100 Rounds**: 52.0%\n**5Ks**: 3\n**Best Solo Streak**: 2\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 1.31\nExpected rounds to beat WR: 9,908,716\nProbability you've already beaten it: 0.0010%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Bob",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Novosibirsk Oblast** - 1/7 (14.3%)\n**Primorsky Krai** - 2/11 (18.2%)\n**Sverdlovsk Oblast** - 1/5 (20.0%)\n**Moscow** - 4/14 (28.6%)\n**Krasnodar Krai** - 2/7 (28.6%)\n**Altai Krai** - 3/10 (30.0%)\n**Moscow Oblast** - 5/10 (50.0%)\n**Perm Krai** - 4/8 (50.0%)\n**Chechen Republic** - 6/8 (75.0%)\n**Tver Oblast** - 6/8 (75.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Tatarstan** - 9/9 (100.0%)\n**Kaliningrad Oblast** - 5/5 (100.0%)\n**Republic of Sakha** - 7/8 (87.5%)\n**Republic of Dagestan** - 8/10 (80.0%)\n**Chechen Republic** - 6/8 (75.0%)\n**Tver Oblast** - 6/8 (75.0%)\n**Moscow Oblast** - 5/10 (50.0%)\n**Perm Krai** - 4/8 (50.0%)\n**Altai Krai** - 3/10 (30.0%)\n**Moscow** - 4/14 (28.6%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Novosibirsk Oblast** mistaken for **Altai Krai** (4 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (4 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (3 times)\n**Moscow** mistaken for **Moscow Oblast** (3 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (3 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Bob (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 24/37\n**Accuracy**: 64.9%\n**5Ks**: 2\n**Best Solo Streak**: 2\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 1.71\nExpected rounds to beat WR: 8\nProbability you've already beaten it: 98.23%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Bob (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Primorsky Krai** - 1/3 (33.3%)\n**Moscow** - 3/5 (60.0%)\n**Republic of Tatarstan** - 3/5 (60.0%)\n**Novosibirsk Oblast** - 3/4 (75.0%)\n**Sverdlovsk Oblast** - 3/4 (75.0%)\n**Republic of Dagestan** - 3/3 (100.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 3/3 (100.0%)\n**Novosibirsk Oblast** - 3/4 (75.0%)\n**Sverdlovsk Oblast** - 3/4 (75.0%)\n**Moscow** - 3/5 (60.0%)\n**Republic of Tatarstan** - 3/5 (60.0%)\n**Primorsky Krai** - 1/3 (33.3%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Moscow** mistaken for **Moscow Oblast** (2 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Bob - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 39/69\n**Accuracy**: 56.5%\n**5Ks**: 2\n**Best Solo Streak**: 2\n**Best Assisted Streak**: 15\n**Average Solo Streak**: 1.20\nExpected rounds to beat WR: 1,580,479\nProbability you've already beaten it: 0.0028%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Bob - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Moscow** - 1/8 (12.5%)\n**Krasnodar Krai** - 1/5 (20.0%)\n**Primorsky Krai** - 1/4 (25.0%)\n**Novosibirsk Oblast** - 1/3 (33.3%)\n**Sverdlovsk Oblast** - 1/3 (33.3%)\n**Altai Krai** - 3/8 (37.5%)\n**Perm Krai** - 3/5 (60.0%)\n**Chechen Republic** - 4/6 (66.7%)\n**Moscow Oblast** - 4/6 (66.7%)\n**Republic of Dagestan** - 6/7 (85.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Tatarstan** - 5/5 (100.0%)\n**Republic of Sakha** - 4/4 (100.0%)\n**Kaliningrad Oblast** - 3/3 (100.0%)\n**Republic of Dagestan** - 6/7 (85.7%)\n**Chechen Republic** - 4/6 (66.7%)\n**Moscow Oblast** - 4/6 (66.7%)\n**Perm Krai** - 3/5 (60.0%)\n**Altai Krai** - 3/8 (37.5%)\n**Novosibirsk Oblast** - 1/3 (33.3%)\n**Sverdlovsk Oblast** - 1/3 (33.3%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (2 times)\n**Moscow** mistaken for **Moscow Oblast** (2 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Bob - A Yandex Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 2/3\n**Accuracy**: 66.7%\n**Best Assisted Streak**: 2",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Bob - An Arbitrary Rural Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 4/11\n**Accuracy**: 36.4%\n**Best Solo Streak**: 2\n**Best Assisted Streak**: 3\n**Average Solo Streak**: 2.00\nExpected rounds to beat WR: 20\nProbability you've already beaten it: 35.91%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Guesses**: 33/106\n**Accuracy**: 31.1%\n**Last 100 Rounds**: 32.0%\n**Peak 100 Rounds**: 33.0%\n**5Ks**: 3\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 4,797,227,055,174\nProbability you've already beaten it: 0.0000%"
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Primorsky Krai** - 0/7 (0.0%)\n**Altai Krai** - 1/6 (16.7%)\n**Kaliningrad Oblast** - 1/6 (16.7%)\n**Republic of Sakha** - 1/6 (16.7%)\n**Perm Krai** - 2/11 (18.2%)\n**Chechen Republic** - 2/9 (22.2%)\n**Krasnodar Krai** - 4/13 (30.8%)\n**Sverdlovsk Oblast** - 3/9 (33.3%)\n**Novosibirsk Oblast** - 2/6 (33.3%)\n**Moscow Oblast** - 2/5 (40.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 6/8 (75.0%)\n**Tver Oblast** - 6/11 (54.5%)\n**Republic of Tatarstan** - 3/7 (42.9%)\n**Moscow Oblast** - 2/5 (40.0%)\n**Sverdlovsk Oblast** - 3/9 (33.3%)\n**Novosibirsk Oblast** - 2/6 (33.3%)\n**Krasnodar Krai** - 4/13 (30.8%)\n**Chechen Republic** - 2/9 (22.2%)\n**Perm Krai** - 2/11 (18.2%)\n**Altai Krai** - 1/6 (16.7%)\n**Kaliningrad Oblast** - 1/6 (16.7%)\n**Republic of Sakha** - 1/6 (16.7%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (7 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (6 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (6 times)\n**Republic of Sakha** mistaken for **Primorsky Krai** (5 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 19/37\n**Accuracy**: 51.4%\n**5Ks**: 3\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 27\nProbability you've already beaten it: 70.05%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Novosibirsk Oblast** - 0/3 (0.0%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Primorsky Krai** - 1/3 (33.3%)\n**Kaliningrad Oblast** - 3/7 (42.9%)\n**Moscow Oblast** - 2/4 (50.0%)\n**Republic of Dagestan** - 4/6 (66.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 4/6 (66.7%)\n**Moscow Oblast** - 2/4 (50.0%)\n**Kaliningrad Oblast** - 3/7 (42.9%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Primorsky Krai** - 1/3 (33.3%)\n**Novosibirsk Oblast** - 0/3 (0.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Primorsky Krai** mistaken for **Republic of Sakha** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nmpz"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara (NMPZ)",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Guesses**: 33/106\n**Accuracy**: 31.1%\n**Last 100 Rounds**: 32.0%\n**Peak 100 Rounds**: 33.0%\n**5Ks**: 3\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 4,797,227,055,174\nProbability you've already beaten it: 0.0000%"
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nmpz"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara (NMPZ)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Primorsky Krai** - 0/7 (0.0%)\n**Altai Krai** - 1/6 (16.7%)\n**Kaliningrad Oblast** - 1/6 (16.7%)\n**Republic of Sakha** - 1/6 (16.7%)\n**Perm Krai** - 2/11 (18.2%)\n**Chechen Republic** - 2/9 (22.2%)\n**Krasnodar Krai** - 4/13 (30.8%)\n**Sverdlovsk Oblast** - 3/9 (33.3%)\n**Novosibirsk Oblast** - 2/6 (33.3%)\n**Moscow Oblast** - 2/5 (40.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 6/8 (75.0%)\n**Tver Oblast** - 6/11 (54.5%)\n**Republic of Tatarstan** - 3/7 (42.9%)\n**Moscow Oblast** - 2/5 (40.0%)\n**Sverdlovsk Oblast** - 3/9 (33.3%)\n**Novosibirsk Oblast** - 2/6 (33.3%)\n**Krasnodar Krai** - 4/13 (30.8%)\n**Chechen Republic** - 2/9 (22.2%)\n**Perm Krai** - 2/11 (18.2%)\n**Altai Krai** - 1/6 (16.7%)\n**Kaliningrad Oblast** - 1/6 (16.7%)\n**Republic of Sakha** - 1/6 (16.7%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (7 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (6 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (6 times)\n**Republic of Sakha** mistaken for **Primorsky Krai** (5 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 22/72\n**Accuracy**: 30.6%\n**5Ks**: 2\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 7,193,899,029,623\nProbability you've already beaten it: 0.0000%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Primorsky Krai** - 0/7 (0.0%)\n**Altai Krai** - 0/5 (0.0%)\n**Republic of Sakha** - 0/4 (0.0%)\n**Chechen Republic** - 1/6 (16.7%)\n**Kaliningrad Oblast** - 1/5 (20.0%)\n**Moscow Oblast** - 1/4 (25.0%)\n**Novosibirsk Oblast** - 1/4 (25.0%)\n**Perm Krai** - 2/6 (33.3%)\n**Sverdlovsk Oblast** - 3/7 (42.9%)\n**Tver Oblast** - 3/7 (42.9%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 4/5 (80.0%)\n**Krasnodar Krai** - 4/8 (50.0%)\n**Republic of Tatarstan** - 2/4 (50.0%)\n**Sverdlovsk Oblast** - 3/7 (42.9%)\n**Tver Oblast** - 3/7 (42.9%)\n**Perm Krai** - 2/6 (33.3%)\n**Moscow Oblast** - 1/4 (25.0%)\n**Novosibirsk Oblast** - 1/4 (25.0%)\n**Kaliningrad Oblast** - 1/5 (20.0%)\n**Chechen Republic** - 1/6 (16.7%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Chechen Republic** mistaken for **Republic of Dagestan** (4 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (4 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (4 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (4 times)\n**Republic of Sakha** mistaken for **Primorsky Krai** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:abr",
+   "mode:nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara - A Balanced Russia (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 7/15\n**Accuracy**: 46.7%\n**5Ks**: 1\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 9\nProbability you've already beaten it: 75.25%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:abr",
+   "mode:nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara - A Balanced Russia (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Republic of Dagestan** - 1/3 (33.3%)\n**Moscow Oblast** - 1/3 (33.3%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 1/3 (33.3%)\n**Moscow Oblast** - 1/3 (33.3%)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "MAP:Rural"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara - An Arbitrary Rural Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 1/2\n**Accuracy**: 50.0%\n**Best Assisted Streak**: 3\nExpected rounds to beat WR: 8\nProbability you've already beaten it: 12.50%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "MAP:Rural"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 19/37\n**Accuracy**: 51.4%\n**5Ks**: 3\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 27\nProbability you've already beaten it: 70.05%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Novosibirsk Oblast** - 0/3 (0.0%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Primorsky Krai** - 1/3 (33.3%)\n**Kaliningrad Oblast** - 3/7 (42.9%)\n**Moscow Oblast** - 2/4 (50.0%)\n**Republic of Dagestan** - 4/6 (66.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 4/6 (66.7%)\n**Moscow Oblast** - 2/4 (50.0%)\n**Kaliningrad Oblast** - 3/7 (42.9%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Primorsky Krai** - 1/3 (33.3%)\n**Novosibirsk Oblast** - 0/3 (0.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Primorsky Krai** mistaken for **Republic of Sakha** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "aar",
+   "x"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 22/72\n**Accuracy**: 30.6%\n**5Ks**: 2\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 7,193,899,029,623\nProbability you've already beaten it: 0.0000%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "aar",
+   "x"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Primorsky Krai** - 0/7 (0.0%)\n**Altai Krai** - 0/5 (0.0%)\n**Republic of Sakha** - 0/4 (0.0%)\n**Chechen Republic** - 1/6 (16.7%)\n**Kaliningrad Oblast** - 1/5 (20.0%)\n**Moscow Oblast** - 1/4 (25.0%)\n**Novosibirsk Oblast** - 1/4 (25.0%)\n**Perm Krai** - 2/6 (33.3%)\n**Sverdlovsk Oblast** - 3/7 (42.9%)\n**Tver Oblast** - 3/7 (42.9%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 4/5 (80.0%)\n**Krasnodar Krai** - 4/8 (50.0%)\n**Republic of Tatarstan** - 2/4 (50.0%)\n**Sverdlovsk Oblast** - 3/7 (42.9%)\n**Tver Oblast** - 3/7 (42.9%)\n**Perm Krai** - 2/6 (33.3%)\n**Moscow Oblast** - 1/4 (25.0%)\n**Novosibirsk Oblast** - 1/4 (25.0%)\n**Kaliningrad Oblast** - 1/5 (20.0%)\n**Chechen Republic** - 1/6 (16.7%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Chechen Republic** mistaken for **Republic of Dagestan** (4 times)\n**Krasnodar Krai** mistaken for **Republic of Dagestan** (4 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (4 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (4 times)\n**Republic of Sakha** mistaken for **Primorsky Krai** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:balanced russia"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Cara - A Balanced Russia",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Guesses**: 10/32\n**Accuracy**: 31.3%\n**5Ks**: 1\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 8\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 1,063\nProbability you've already beaten it: 2.51%"
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:balanced russia"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Cara - A Balanced Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Perm Krai** - 0/5 (0.0%)\n**Krasnodar Krai** - 0/4 (0.0%)\n**Chechen Republic** - 1/3 (33.3%)\n**Republic of Tatarstan** - 1/3 (33.3%)\n**Republic of Dagestan** - 2/3 (66.7%)\n**Tver Oblast** - 3/4 (75.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Tver Oblast** - 3/4 (75.0%)\n**Republic of Dagestan** - 2/3 (66.7%)\n**Chechen Republic** - 1/3 (33.3%)\n**Republic of Tatarstan** - 1/3 (33.3%)\n**Perm Krai** - 0/5 (0.0%)\n**Krasnodar Krai** - 0/4 (0.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (3 times)\n**Moscow** mistaken for **Moscow Oblast** (2 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (2 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:atlantis"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:atlantis"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:moving"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:moving"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Dan",
+     "color": 3447003,
+     "description": "**Guesses**: 31/87\n**Accuracy**: 35.6%\n**5Ks**: 1\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 6\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 163,587,475,613\nProbability you've already beaten it: 0.0000%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Dan",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Krasnodar Krai** - 1/7 (14.3%)\n**Kaliningrad Oblast** - 1/6 (16.7%)\n**Chechen Republic** - 1/5 (20.0%)\n**Sverdlovsk Oblast** - 1/5 (20.0%)\n**Moscow Oblast** - 2/9 (22.2%)\n**Novosibirsk Oblast** - 2/8 (25.0%)\n**Republic of Tatarstan** - 1/3 (33.3%)\n**Altai Krai** - 5/14 (35.7%)\n**Primorsky Krai** - 3/6 (50.0%)\n**Tver Oblast** - 3/6 (50.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Republic of Dagestan** - 2/3 (66.7%)\n**Moscow** - 5/9 (55.6%)\n**Primorsky Krai** - 3/6 (50.0%)\n**Tver Oblast** - 3/6 (50.0%)\n**Perm Krai** - 2/4 (50.0%)\n**Altai Krai** - 5/14 (35.7%)\n**Republic of Tatarstan** - 1/3 (33.3%)\n**Novosibirsk Oblast** - 2/8 (25.0%)\n**Moscow Oblast** - 2/9 (22.2%)\n**Chechen Republic** - 1/5 (20.0%)\n**Sverdlovsk Oblast** - 1/5 (20.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Altai Krai** mistaken for **Novosibirsk Oblast** (7 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (4 times)\n**Moscow Oblast** mistaken for **Moscow** (3 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (3 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Dan (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 11/28\n**Accuracy**: 39.3%\n**5Ks**: 1\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 6\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 106\nProbability you've already beaten it: 20.23%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Dan (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Moscow** - 0/4 (0.0%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Sverdlovsk Oblast** - 1/3 (33.3%)\n**Primorsky Krai** - 2/3 (66.7%)\n**Novosibirsk Oblast** - 3/3 (100.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Novosibirsk Oblast** - 3/3 (100.0%)\n**Primorsky Krai** - 2/3 (66.7%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Sverdlovsk Oblast** - 1/3 (33.3%)\n**Moscow** - 0/4 (0.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (2 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Dan - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 14/40\n**Accuracy**: 35.0%\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 6\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 250,206,674,796\nProbability you've already beaten it: 0.0000%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Dan - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Sverdlovsk Oblast** - 0/4 (0.0%)\n**Novosibirsk Oblast** - 0/3 (0.0%)\n**Moscow Oblast** - 1/5 (20.0%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Perm Krai** - 1/3 (33.3%)\n**Altai Krai** - 4/10 (40.0%)\n**Moscow** - 2/3 (66.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Moscow** - 2/3 (66.7%)\n**Altai Krai** - 4/10 (40.0%)\n**Krasnodar Krai** - 1/3 (33.3%)\n**Perm Krai** - 1/3 (33.3%)\n**Moscow Oblast** - 1/5 (20.0%)\n**Sverdlovsk Oblast** - 0/4 (0.0%)\n**Novosibirsk Oblast** - 0/3 (0.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Altai Krai** mistaken for **Novosibirsk Oblast** (4 times)\n**Moscow Oblast** mistaken for **Tver Oblast** (2 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (2 times)\n**Perm Krai** mistaken for **Sverdlovsk Oblast** (2 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Dan - A Yandex Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 2/3\n**Accuracy**: 66.7%\n**Best Assisted Streak**: 2",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Dan - An Arbitrary Rural Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 3/12\n**Accuracy**: 25.0%\n**Best Solo Streak**: 1\n**Best Assisted Streak**: 3\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 64\nProbability you've already beaten it: 14.57%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Dan - An Arbitrary Rural Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Moscow** - 2/3 (66.7%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Moscow** - 2/3 (66.7%)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Eve (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 4/6\n**Accuracy**: 66.7%\n**Best Assisted Streak**: 3\nExpected rounds to beat WR: 7\nProbability you've already beaten it: 24.66%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivisions for Eve (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest",
+       "value": "**Moscow** - 3/5 (60.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest",
+       "value": "**Moscow** - 3/5 (60.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Moscow** mistaken for **Moscow Oblast** (2 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "embed": {
+     "title": "Stats for Finn",
+     "color": 3447003,
+     "description": "**Guesses**: 3/20\n**Accuracy**: 15.0%\n**Best Solo Streak**: 1\n**Average Solo Streak**: 1.00\nExpected rounds to beat WR: 396,021,280,423,661,273,088\nProbability you've already beaten it: 0.0000%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:rural"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:aar"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats",
+  "args": [
+   "map:rural"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats subdivisions",
+  "args": [
+   "map:rural"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "Not enough data yet! You need at least 3 guesses for a subdivision to be ranked."
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Guesses**: 329/609\n**Accuracy**: 54.0%\n**5Ks**: 20\n**Average Solo Streak**: 1.42"
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Subdivision Statistics",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest Subdivisions",
+       "value": "**Novosibirsk Oblast** - 13/39 (33.3%)\n**Kaliningrad Oblast** - 13/32 (40.6%)\n**Perm Krai** - 21/47 (44.7%)\n**Moscow** - 22/48 (45.8%)\n**Primorsky Krai** - 20/43 (46.5%)\n**Krasnodar Krai** - 30/62 (48.4%)\n**Chechen Republic** - 21/43 (48.8%)\n**Altai Krai** - 23/47 (48.9%)\n**Sverdlovsk Oblast** - 21/39 (53.8%)\n**Moscow Oblast** - 28/51 (54.9%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest Subdivisions",
+       "value": "**Republic of Dagestan** - 39/47 (83.0%)\n**Republic of Tatarstan** - 32/42 (76.2%)\n**Republic of Sakha** - 19/28 (67.9%)\n**Tver Oblast** - 27/41 (65.9%)\n**Moscow Oblast** - 28/51 (54.9%)\n**Sverdlovsk Oblast** - 21/39 (53.8%)\n**Altai Krai** - 23/47 (48.9%)\n**Chechen Republic** - 21/43 (48.8%)\n**Krasnodar Krai** - 30/62 (48.4%)\n**Primorsky Krai** - 20/43 (46.5%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (17 times)\n**Moscow** mistaken for **Moscow Oblast** (15 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (15 times)\n**Altai Krai** mistaken for **Novosibirsk Oblast** (13 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (13 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (13 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (12 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (11 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (10 times)\n**Moscow Oblast** mistaken for **Moscow** (9 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 118/186\n**Accuracy**: 63.4%\n**5Ks**: 8\n**Average Solo Streak**: 0.32",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Subdivision Statistics (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest Subdivisions",
+       "value": "**Primorsky Krai** - 5/12 (41.7%)\n**Moscow** - 10/23 (43.5%)\n**Kaliningrad Oblast** - 8/16 (50.0%)\n**Moscow Oblast** - 6/10 (60.0%)\n**Perm Krai** - 6/10 (60.0%)\n**Krasnodar Krai** - 9/14 (64.3%)\n**Republic of Tatarstan** - 9/14 (64.3%)\n**Republic of Sakha** - 10/15 (66.7%)\n**Novosibirsk Oblast** - 11/15 (73.3%)\n**Sverdlovsk Oblast** - 9/12 (75.0%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest Subdivisions",
+       "value": "**Republic of Dagestan** - 14/16 (87.5%)\n**Altai Krai** - 11/13 (84.6%)\n**Tver Oblast** - 9/11 (81.8%)\n**Sverdlovsk Oblast** - 9/12 (75.0%)\n**Novosibirsk Oblast** - 11/15 (73.3%)\n**Republic of Sakha** - 10/15 (66.7%)\n**Republic of Tatarstan** - 9/14 (64.3%)\n**Krasnodar Krai** - 9/14 (64.3%)\n**Perm Krai** - 6/10 (60.0%)\n**Moscow Oblast** - 6/10 (60.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Primorsky Krai** mistaken for **Republic of Sakha** (7 times)\n**Moscow** mistaken for **Moscow Oblast** (6 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (3 times)\n**Moscow** mistaken for **Republic of Sakha** (3 times)\n**Republic of Sakha** mistaken for **Primorsky Krai** (3 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (3 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "mode:nmpz"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats (NMPZ)",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Guesses**: 329/609\n**Accuracy**: 54.0%\n**5Ks**: 20\n**Average Solo Streak**: 1.42"
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "mode:nmpz"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Subdivision Statistics (NMPZ)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest Subdivisions",
+       "value": "**Novosibirsk Oblast** - 13/39 (33.3%)\n**Kaliningrad Oblast** - 13/32 (40.6%)\n**Perm Krai** - 21/47 (44.7%)\n**Moscow** - 22/48 (45.8%)\n**Primorsky Krai** - 20/43 (46.5%)\n**Krasnodar Krai** - 30/62 (48.4%)\n**Chechen Republic** - 21/43 (48.8%)\n**Altai Krai** - 23/47 (48.9%)\n**Sverdlovsk Oblast** - 21/39 (53.8%)\n**Moscow Oblast** - 28/51 (54.9%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest Subdivisions",
+       "value": "**Republic of Dagestan** - 39/47 (83.0%)\n**Republic of Tatarstan** - 32/42 (76.2%)\n**Republic of Sakha** - 19/28 (67.9%)\n**Tver Oblast** - 27/41 (65.9%)\n**Moscow Oblast** - 28/51 (54.9%)\n**Sverdlovsk Oblast** - 21/39 (53.8%)\n**Altai Krai** - 23/47 (48.9%)\n**Chechen Republic** - 21/43 (48.8%)\n**Krasnodar Krai** - 30/62 (48.4%)\n**Primorsky Krai** - 20/43 (46.5%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (17 times)\n**Moscow** mistaken for **Moscow Oblast** (15 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (15 times)\n**Altai Krai** mistaken for **Novosibirsk Oblast** (13 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (13 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (13 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (12 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (11 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (10 times)\n**Moscow Oblast** mistaken for **Moscow** (9 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 215/380\n**Accuracy**: 56.6%\n**5Ks**: 9\n**Average Solo Streak**: 2.01",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Subdivision Statistics - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "💀 Hardest Subdivisions",
+       "value": "**Novosibirsk Oblast** - 8/24 (33.3%)\n**Kaliningrad Oblast** - 7/18 (38.9%)\n**Sverdlovsk Oblast** - 10/21 (47.6%)\n**Moscow** - 13/27 (48.1%)\n**Chechen Republic** - 16/32 (50.0%)\n**Krasnodar Krai** - 22/42 (52.4%)\n**Altai Krai** - 19/36 (52.8%)\n**Perm Krai** - 15/28 (53.6%)\n**Moscow Oblast** - 20/35 (57.1%)\n**Primorsky Krai** - 16/28 (57.1%)",
+       "inline": false
+      },
+      {
+       "name": "🎯 Easiest Subdivisions",
+       "value": "**Republic of Dagestan** - 25/29 (86.2%)\n**Republic of Tatarstan** - 21/25 (84.0%)\n**Tver Oblast** - 14/20 (70.0%)\n**Republic of Sakha** - 9/15 (60.0%)\n**Primorsky Krai** - 16/28 (57.1%)\n**Moscow Oblast** - 20/35 (57.1%)\n**Perm Krai** - 15/28 (53.6%)\n**Altai Krai** - 19/36 (52.8%)\n**Krasnodar Krai** - 22/42 (52.4%)\n**Chechen Republic** - 16/32 (50.0%)",
+       "inline": false
+      },
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Krasnodar Krai** mistaken for **Republic of Dagestan** (12 times)\n**Chechen Republic** mistaken for **Republic of Dagestan** (11 times)\n**Novosibirsk Oblast** mistaken for **Altai Krai** (10 times)\n**Altai Krai** mistaken for **Novosibirsk Oblast** (9 times)\n**Moscow** mistaken for **Moscow Oblast** (8 times)\n**Perm Krai** mistaken for **Republic of Tatarstan** (8 times)\n**Sverdlovsk Oblast** mistaken for **Perm Krai** (8 times)\n**Moscow Oblast** mistaken for **Tver Oblast** (7 times)\n**Kaliningrad Oblast** mistaken for **Tver Oblast** (6 times)\n**Primorsky Krai** mistaken for **Republic of Sakha** (6 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "map:abr",
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats - A Balanced Russia (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 40/60\n**Accuracy**: 66.7%\n**5Ks**: 5\n**Average Solo Streak**: 0.24",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "map:abr",
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Subdivision Statistics - A Balanced Russia (NM)",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "❌ Common Mistakes",
+       "value": "**Primorsky Krai** mistaken for **Republic of Sakha** (4 times)",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats - A Yandex Russia",
+     "color": 3447003,
+     "description": "**Guesses**: 4/6\n**Accuracy**: 66.7%",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "map:yandex"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "rural",
+   "nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Global Stats - An Arbitrary Rural Russia (NM)",
+     "color": 3447003,
+     "description": "**Guesses**: 21/39\n**Accuracy**: 53.8%\n**Average Solo Streak**: 0.29",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "rural",
+   "nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "No stats recorded yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats global",
+  "args": [
+   "map:none"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `map:none`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "stats global subdivisions",
+  "args": [
+   "map:none"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": null,
+     "color": 15158332,
+     "fields": [],
+     "description": "Nothing is called `map:none`. `!play` lists the maps."
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Alice",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (24): 95.8%\n**Republic of Tatarstan** (22): 86.4%\n**Primorsky Krai** (17): 88.2%\n**Altai Krai** (16): 87.5%\n**Sverdlovsk Oblast** (19): 84.2%\n**Tver Oblast** (14): 85.7%\n**Republic of Sakha** (11): 81.8%\n**Krasnodar Krai** (34): 67.6%\n**Moscow Oblast** (25): 68.0%\n**Moscow** (21): 61.9%\n**Perm Krai** (23): 56.5%\n**Chechen Republic** (20): 55.0%\n**Novosibirsk Oblast** (17): 47.1%\n**Kaliningrad Oblast** (13): 46.2%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Alice",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (24): 95.8%\n**Republic of Tatarstan** (22): 86.4%\n**Primorsky Krai** (17): 88.2%\n**Altai Krai** (16): 87.5%\n**Sverdlovsk Oblast** (19): 84.2%\n**Tver Oblast** (14): 85.7%\n**Republic of Sakha** (11): 81.8%\n**Krasnodar Krai** (34): 67.6%\n**Moscow Oblast** (25): 68.0%\n**Moscow** (21): 61.9%\n**Perm Krai** (23): 56.5%\n**Novosibirsk Oblast** (17): 47.1%\n\nYou hold **12** subdivision records.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Alice - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (15): 93.3%\n**Altai Krai** (13): 92.3%\n**Republic of Tatarstan** (16): 87.5%\n**Primorsky Krai** (15): 86.7%\n**Tver Oblast** (10): 80.0%\n**Moscow Oblast** (20): 70.0%\n**Sverdlovsk Oblast** (7): 85.7%\n**Krasnodar Krai** (26): 61.5%\n**Perm Krai** (14): 64.3%\n**Moscow** (16): 62.5%\n**Republic of Sakha** (7): 71.4%\n**Chechen Republic** (18): 55.6%\n**Novosibirsk Oblast** (14): 42.9%\n**Kaliningrad Oblast** (8): 37.5%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Alice - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (15): 93.3%\n**Altai Krai** (13): 92.3%\n**Republic of Tatarstan** (16): 87.5%\n**Primorsky Krai** (15): 86.7%\n**Tver Oblast** (10): 80.0%\n**Moscow Oblast** (20): 70.0%\n**Sverdlovsk Oblast** (7): 85.7%\n**Krasnodar Krai** (26): 61.5%\n**Moscow** (16): 62.5%\n**Perm Krai** (14): 64.3%\n**Republic of Sakha** (7): 71.4%\n**Chechen Republic** (18): 55.6%\n**Novosibirsk Oblast** (14): 42.9%\n**Kaliningrad Oblast** (8): 37.5%\n\nYou hold **14** subdivision records.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Alice (NM)",
+     "color": 3447003,
+     "description": "**Altai Krai** (8): 100.0%\n**Republic of Dagestan** (7): 100.0%\n**Republic of Sakha** (9): 88.9%\n**Novosibirsk Oblast** (5): 100.0%\n**Republic of Tatarstan** (7): 85.7%\n**Krasnodar Krai** (7): 85.7%\n**Tver Oblast** (5): 80.0%\n**Kaliningrad Oblast** (6): 66.7%\n**Perm Krai** (5): 60.0%\n**Moscow** (8): 37.5%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Alice (NM)",
+     "color": 3447003,
+     "description": "**Altai Krai** (8): 100.0%\n**Republic of Dagestan** (7): 100.0%\n**Republic of Sakha** (9): 88.9%\n**Novosibirsk Oblast** (5): 100.0%\n**Krasnodar Krai** (7): 85.7%\n**Republic of Tatarstan** (7): 85.7%\n**Tver Oblast** (5): 80.0%\n**Kaliningrad Oblast** (6): 66.7%\n**Perm Krai** (5): 60.0%\n\nYou hold **9** subdivision records.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Alice - A Balanced Russia",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (9): 100.0%\n**Sverdlovsk Oblast** (12): 83.3%\n**Krasnodar Krai** (8): 87.5%\n**Republic of Tatarstan** (5): 80.0%\n**Moscow** (5): 60.0%\n**Kaliningrad Oblast** (5): 60.0%\n**Perm Krai** (8): 37.5%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Alice - A Balanced Russia",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (9): 100.0%\n**Sverdlovsk Oblast** (12): 83.3%\n**Krasnodar Krai** (8): 87.5%\n**Republic of Tatarstan** (5): 80.0%\n**Kaliningrad Oblast** (5): 60.0%\n**Moscow** (5): 60.0%\n**Perm Krai** (8): 37.5%\n\nYou hold **7** subdivision records.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "5Ks for Alice",
+     "color": 3447003,
+     "fields": [
+      {
+       "name": "Locations",
+       "value": "**Tver Oblast**: 3\n**Krasnodar Krai**: 3\n**Republic of Sakha**: 2\n**Primorsky Krai**: 2\n**Republic of Dagestan**: 2\n**Republic of Tatarstan**: 1\n**Novosibirsk Oblast**: 1\n**Moscow Oblast**: 1",
+       "inline": false
+      }
+     ],
+     "description": "Total: **15**"
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Bob",
+     "color": 3447003,
+     "description": "**Republic of Tatarstan** (9): 100.0%\n**Republic of Sakha** (8): 87.5%\n**Kaliningrad Oblast** (5): 100.0%\n**Republic of Dagestan** (10): 80.0%\n**Tver Oblast** (8): 75.0%\n**Chechen Republic** (8): 75.0%\n**Moscow Oblast** (10): 50.0%\n**Perm Krai** (8): 50.0%\n**Moscow** (14): 28.6%\n**Altai Krai** (10): 30.0%\n**Krasnodar Krai** (7): 28.6%\n**Primorsky Krai** (11): 18.2%\n**Sverdlovsk Oblast** (5): 20.0%\n**Novosibirsk Oblast** (7): 14.3%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Bob",
+     "color": 3447003,
+     "description": "**Kaliningrad Oblast** (5): 100.0%\n**Chechen Republic** (8): 75.0%\n\nYou hold **2** subdivision records.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Bob - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Republic of Tatarstan** (5): 100.0%\n**Republic of Dagestan** (7): 85.7%\n**Moscow Oblast** (6): 66.7%\n**Chechen Republic** (6): 66.7%\n**Perm Krai** (5): 60.0%\n**Altai Krai** (8): 37.5%\n**Krasnodar Krai** (5): 20.0%\n**Moscow** (8): 12.5%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Bob (NM)",
+     "color": 3447003,
+     "description": "**Republic of Tatarstan** (5): 60.0%\n**Moscow** (5): 60.0%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Bob (NM)",
+     "color": 3447003,
+     "description": "**Moscow** (5): 60.0%\n\nYou hold **1** subdivision record.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Bob - A Balanced Russia",
+     "color": 3447003,
+     "description": "**Primorsky Krai** (5): 20.0%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Bob - A Balanced Russia",
+     "color": 3447003,
+     "description": "**Primorsky Krai** (5): 20.0%\n\nYou hold **1** subdivision record.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 1002,
+  "name": "Bob",
+  "posts": [
+   {
+    "embed": {
+     "title": "5Ks for Bob",
+     "color": 3447003,
+     "description": "Total: **5**",
+     "fields": [
+      {
+       "name": "Locations",
+       "value": "**Republic of Sakha**: 2\n**Republic of Tatarstan**: 1\n**Primorsky Krai**: 1\n**Novosibirsk Oblast**: 1",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Cara",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Republic of Dagestan** (8): 75.0%\n**Tver Oblast** (11): 54.5%\n**Republic of Tatarstan** (7): 42.9%\n**Sverdlovsk Oblast** (9): 33.3%\n**Moscow Oblast** (5): 40.0%\n**Krasnodar Krai** (13): 30.8%\n**Novosibirsk Oblast** (6): 33.3%\n**Chechen Republic** (9): 22.2%\n**Perm Krai** (11): 18.2%\n**Republic of Sakha** (6): 16.7%\n**Kaliningrad Oblast** (6): 16.7%\n**Altai Krai** (6): 16.7%\n**Primorsky Krai** (7): 0.0%\n"
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Cara - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (5): 80.0%\n**Krasnodar Krai** (8): 50.0%\n**Tver Oblast** (7): 42.9%\n**Sverdlovsk Oblast** (7): 42.9%\n**Perm Krai** (6): 33.3%\n**Kaliningrad Oblast** (5): 20.0%\n**Chechen Republic** (6): 16.7%\n**Primorsky Krai** (7): 0.0%\n**Altai Krai** (5): 0.0%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Cara (NM)",
+     "color": 3447003,
+     "description": "**Republic of Dagestan** (6): 66.7%\n**Kaliningrad Oblast** (7): 42.9%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Cara - A Balanced Russia",
+     "color": 3447003,
+     "fields": [],
+     "description": "**Perm Krai** (5): 0.0%\n"
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 1003,
+  "name": "Cara",
+  "posts": [
+   {
+    "embed": {
+     "title": "5Ks for Cara",
+     "color": 3447003,
+     "description": "Total: **6**",
+     "fields": [
+      {
+       "name": "Locations",
+       "value": "**Tver Oblast**: 3\n**Republic of Tatarstan**: 1\n**Moscow Oblast**: 1\n**Chechen Republic**: 1",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Dan",
+     "color": 3447003,
+     "description": "**Moscow** (9): 55.6%\n**Tver Oblast** (6): 50.0%\n**Primorsky Krai** (6): 50.0%\n**Altai Krai** (14): 35.7%\n**Novosibirsk Oblast** (8): 25.0%\n**Moscow Oblast** (9): 22.2%\n**Sverdlovsk Oblast** (5): 20.0%\n**Chechen Republic** (5): 20.0%\n**Kaliningrad Oblast** (6): 16.7%\n**Krasnodar Krai** (7): 14.3%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Dan - An Arbitrary Russia",
+     "color": 3447003,
+     "description": "**Altai Krai** (10): 40.0%\n**Moscow Oblast** (5): 20.0%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "5Ks for Dan",
+     "color": 3447003,
+     "description": "Total: **2**",
+     "fields": [
+      {
+       "name": "Locations",
+       "value": "**Moscow Oblast**: 1\n**Altai Krai**: 1",
+       "inline": false
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "embed": {
+     "title": "All Subdivisions for Eve (NM)",
+     "color": 3447003,
+     "description": "**Moscow** (5): 60.0%\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "embed": {
+     "title": "Best Subdivisions for Eve (NM)",
+     "color": 3447003,
+     "description": "**Moscow** (5): 60.0%\n\nYou hold **1** subdivision record.",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 1005,
+  "name": "Eve",
+  "posts": [
+   {
+    "text": "You haven't gotten any 5Ks yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 1006,
+  "name": "Finn",
+  "posts": [
+   {
+    "text": "You haven't gotten any 5Ks yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "map:aar"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "map:aar"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "all",
+  "args": [
+   "abr"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You need at least 5 guesses on a subdivision to see stats!"
+   }
+  ]
+ },
+ {
+  "command": "best",
+  "args": [
+   "abr"
+  ],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You aren't the best at any subdivisions yet!"
+   }
+  ]
+ },
+ {
+  "command": "5k",
+  "args": [],
+  "user": 9999,
+  "name": "Nobody",
+  "posts": [
+   {
+    "text": "You haven't gotten any 5Ks yet!"
+   }
+  ]
+ },
+ {
+  "command": "best g",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivision Masters",
+     "color": 15844367,
+     "description": "**Republic of Dagestan** (24): <@1001> (95.8%)\n**Republic of Tatarstan** (22): <@1001> (86.4%)\n**Primorsky Krai** (17): <@1001> (88.2%)\n**Altai Krai** (16): <@1001> (87.5%)\n**Sverdlovsk Oblast** (19): <@1001> (84.2%)\n**Tver Oblast** (14): <@1001> (85.7%)\n**Republic of Sakha** (11): <@1001> (81.8%)\n**Kaliningrad Oblast** (5): <@1002> (100.0%)\n**Krasnodar Krai** (34): <@1001> (67.6%)\n**Moscow Oblast** (25): <@1001> (68.0%)\n**Chechen Republic** (8): <@1002> (75.0%)\n**Moscow** (21): <@1001> (61.9%)\n**Perm Krai** (23): <@1001> (56.5%)\n**Novosibirsk Oblast** (17): <@1001> (47.1%)\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best g",
+  "args": [
+   "mode:nm"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivision Masters (NM)",
+     "color": 15844367,
+     "description": "**Altai Krai** (8): <@1001> (100.0%)\n**Republic of Dagestan** (7): <@1001> (100.0%)\n**Republic of Sakha** (9): <@1001> (88.9%)\n**Novosibirsk Oblast** (5): <@1001> (100.0%)\n**Krasnodar Krai** (7): <@1001> (85.7%)\n**Republic of Tatarstan** (7): <@1001> (85.7%)\n**Tver Oblast** (5): <@1001> (80.0%)\n**Kaliningrad Oblast** (6): <@1001> (66.7%)\n**Moscow** (5): <@1002> (60.0%)\n**Moscow** (5): <@1005> (60.0%)\n**Perm Krai** (5): <@1001> (60.0%)\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best g",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivision Masters - An Arbitrary Russia",
+     "color": 15844367,
+     "description": "**Republic of Dagestan** (15): <@1001> (93.3%)\n**Altai Krai** (13): <@1001> (92.3%)\n**Republic of Tatarstan** (16): <@1001> (87.5%)\n**Primorsky Krai** (15): <@1001> (86.7%)\n**Tver Oblast** (10): <@1001> (80.0%)\n**Moscow Oblast** (20): <@1001> (70.0%)\n**Sverdlovsk Oblast** (7): <@1001> (85.7%)\n**Krasnodar Krai** (26): <@1001> (61.5%)\n**Moscow** (16): <@1001> (62.5%)\n**Perm Krai** (14): <@1001> (64.3%)\n**Republic of Sakha** (7): <@1001> (71.4%)\n**Chechen Republic** (18): <@1001> (55.6%)\n**Novosibirsk Oblast** (14): <@1001> (42.9%)\n**Kaliningrad Oblast** (8): <@1001> (37.5%)\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best g",
+  "args": [
+   "map:abr",
+   "mode:nmpz"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Subdivision Masters - A Balanced Russia (NMPZ)",
+     "color": 15844367,
+     "description": "**Republic of Dagestan** (9): <@1001> (100.0%)\n**Sverdlovsk Oblast** (12): <@1001> (83.3%)\n**Krasnodar Krai** (8): <@1001> (87.5%)\n**Republic of Tatarstan** (5): <@1001> (80.0%)\n**Kaliningrad Oblast** (5): <@1001> (60.0%)\n**Moscow** (5): <@1001> (60.0%)\n**Perm Krai** (8): <@1001> (37.5%)\n**Primorsky Krai** (5): <@1002> (20.0%)\n",
+     "fields": []
+    }
+   }
+  ]
+ },
+ {
+  "command": "best g",
+  "args": [
+   "yandex"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "No rankings available yet!"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Alice's Accuracy Chart",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Alice's Accuracy Chart - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "mode:nm",
+   "2025-10-01",
+   "2025-10-31"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Alice's Accuracy Chart (NM) (2025-10-01 to 2025-10-31)",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "2025-10-02",
+   "2025-10-02"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Alice's Accuracy Chart (2025-10-02 to 2025-10-02)",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "map:abr",
+   "2025-11-01",
+   "2025-12-31"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Alice's Accuracy Chart - A Balanced Russia (2025-11-01 to 2025-12-31)",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "2025-10-05",
+   "2025-10-20"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "embed": {
+     "title": "Alice's Accuracy Chart (2025-10-05 to 2025-10-20)",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "30"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "No stats available."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "2025-10-01",
+   "soon"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "Invalid date format. Use YYYY-MM-DD or number of days."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "world",
+   "map:yandex"
+  ],
+  "user": 1001,
+  "name": "Alice",
+  "posts": [
+   {
+    "text": "No stats available on A Yandex Russia."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Dan's Accuracy Chart",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "map:aar"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Dan's Accuracy Chart - An Arbitrary Russia",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "mode:nm",
+   "2025-10-01",
+   "2025-10-31"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Dan's Accuracy Chart (NM) (2025-10-01 to 2025-10-31)",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "2025-10-02",
+   "2025-10-02"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "No stats available."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "map:abr",
+   "2025-11-01",
+   "2025-12-31"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Dan's Accuracy Chart - A Balanced Russia (2025-11-01 to 2025-12-31)",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "2025-10-05",
+   "2025-10-20"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "No stats available."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "30"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "No stats available."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "2025-10-01",
+   "soon"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "text": "Invalid date format. Use YYYY-MM-DD or number of days."
+   }
+  ]
+ },
+ {
+  "command": "stats chart",
+  "args": [
+   "world",
+   "map:yandex"
+  ],
+  "user": 1004,
+  "name": "Dan",
+  "posts": [
+   {
+    "embed": {
+     "title": "Dan's Accuracy Chart - A Yandex Russia",
+     "color": 3447003,
+     "fields": [],
+     "image": "attachment://chart.png"
+    },
+    "file": "chart.png"
+   }
+  ]
+ }
+]

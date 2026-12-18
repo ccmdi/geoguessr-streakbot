@@ -1,0 +1,1153 @@
+[
+  {
+    "id": "RU-AD",
+    "name": "Republic of Adygea",
+    "aliases": [
+      "Adygea",
+      "Adygeya",
+      "Adyghea",
+      "Adygheia",
+      "AD",
+      "ADY",
+      "Respublika Adygeya"
+    ],
+    "iso": "RU-AD",
+    "wikidata": "Q3734",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-AL",
+    "name": "Republic of Altai",
+    "aliases": [
+      "Altai Republic",
+      "Gorniy Altai",
+      "Gorny Altai",
+      "AL",
+      "Gorno",
+      "Respublika Altay"
+    ],
+    "iso": "RU-AL",
+    "wikidata": "Q5971",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-BA",
+    "name": "Republic of Bashkortostan",
+    "aliases": [
+      "Bashkiria",
+      "Bashkortostan",
+      "Bashkir",
+      "BA",
+      "bash",
+      "bashkort",
+      "ufa",
+      "Bashkortostan Republic"
+    ],
+    "iso": "RU-BA",
+    "wikidata": "Q5710",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-BU",
+    "name": "Republic of Buryatia",
+    "aliases": [
+      "Buryatia",
+      "Buryat",
+      "Buryatiya",
+      "BU",
+      "Respublika Buryatiya"
+    ],
+    "iso": "RU-BU",
+    "wikidata": "Q6809",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-CE",
+    "name": "Chechen Republic",
+    "aliases": [
+      "Chechnya",
+      "Chechenia",
+      "Ichkeria",
+      "Nokhchiyn Respublika",
+      "CE",
+      "chech",
+      "grozny",
+      "Chechenskaya Respublika"
+    ],
+    "iso": "RU-CE",
+    "wikidata": "Q5187",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-CU",
+    "name": "Chuvash Republic",
+    "aliases": [
+      "Chuvashia",
+      "Chuvash",
+      "CU",
+      "cheboksary",
+      "Chuvashskaya Respublika"
+    ],
+    "iso": "RU-CU",
+    "wikidata": "Q5466",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-DA",
+    "name": "Republic of Dagestan",
+    "aliases": [
+      "Dagestan",
+      "Daghestan",
+      "DA",
+      "Dage",
+      "Dag",
+      "Makhachkala",
+      "Dagestan Republic"
+    ],
+    "iso": "RU-DA",
+    "wikidata": "Q5118",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-IN",
+    "name": "Republic of Ingushetia",
+    "aliases": [
+      "Ingushetia",
+      "Ingushetiya",
+      "IN",
+      "Ingush",
+      "Ingushetia Republic",
+      "Respublika Ingushetiya"
+    ],
+    "iso": "RU-IN",
+    "wikidata": "Q5219",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-KB",
+    "name": "Kabardino-Balkaria Republic",
+    "aliases": [
+      "Kabardino Balkaria",
+      "Kabardino Balkar",
+      "Kabardin Balkar",
+      "KB",
+      "kab",
+      "Kabardino",
+      "Balkaria",
+      "balkar",
+      "kabardino-balkarian republic",
+      "kabardino-balkaria",
+      "kabardion",
+      "kabardino balkarian republic",
+      "nalchik",
+      "Kabardino-Balkarskaya Respublika"
+    ],
+    "iso": "RU-KB",
+    "wikidata": "Q5267",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-KL",
+    "name": "Republic of Kalmykia",
+    "aliases": [
+      "Kalmykia",
+      "Kalmyk",
+      "Kalmykiya",
+      "Khalmg Tangch",
+      "KL",
+      "elista"
+    ],
+    "iso": "RU-KL",
+    "wikidata": "Q3953",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-KC",
+    "name": "Karachay-Cherkess Republic",
+    "aliases": [
+      "Karachay Cherkessia",
+      "Karachai Cherkess",
+      "Karachayevo Cherkessiya",
+      "KC",
+      "karachay",
+      "cherkess",
+      "cherkessiya",
+      "cherkessia",
+      "karachay-cherkessia",
+      "Cherkessk",
+      "Karachayevo-Cherkesiya"
+    ],
+    "iso": "RU-KC",
+    "wikidata": "Q5328",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-KR",
+    "name": "Republic of Karelia",
+    "aliases": [
+      "Karelia",
+      "Kareliya",
+      "KR",
+      "Karjala",
+      "Respublika Kareliya"
+    ],
+    "iso": "RU-KR",
+    "wikidata": "Q1914",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-KK",
+    "name": "Republic of Khakassia",
+    "aliases": [
+      "Khakassia",
+      "Khakassiya",
+      "Khakasia",
+      "KK",
+      "khakassia republic",
+      "abakan",
+      "abaza",
+      "Respublika Khakasiya"
+    ],
+    "iso": "RU-KK",
+    "wikidata": "Q6543",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-KO",
+    "name": "Komi Republic",
+    "aliases": [
+      "Komi",
+      "KO",
+      "Komi-Permyak",
+      "Komi-Permyak Autonomous Okrug",
+      "Komi-Permyak Autonomous District"
+    ],
+    "iso": "RU-KO",
+    "wikidata": "Q2073",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-ME",
+    "name": "Mari El Republic",
+    "aliases": [
+      "Mari El",
+      "Mari",
+      "Mariy El",
+      "ME",
+      "Yoshkar-Ola",
+      "yoshkar",
+      "el mari",
+      "Respublika Mariy-El"
+    ],
+    "iso": "RU-ME",
+    "wikidata": "Q5446",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-MO",
+    "name": "Republic of Mordovia",
+    "aliases": [
+      "Mordovia",
+      "Mordoviya",
+      "MO",
+      "Saransk",
+      "Respublika Mordoviya"
+    ],
+    "iso": "RU-MO",
+    "wikidata": "Q5340",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-SA",
+    "name": "Republic of Sakha",
+    "aliases": [
+      "Sakha",
+      "Yakutia",
+      "Yakutsk",
+      "Yakutiya",
+      "SA",
+      "Respublika Sakha (Yakutiya)"
+    ],
+    "iso": "RU-SA",
+    "wikidata": "Q6605",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-SE",
+    "name": "Republic of North Ossetia-Alania",
+    "aliases": [
+      "North Ossetia–Alania Republic",
+      "Respublika Severnaya Osetia-Alania",
+      "North Ossetia–Alania",
+      "North Ossetia",
+      "Alania",
+      "Ossetia",
+      "Ironston",
+      "Iron",
+      "Alaniya",
+      "SE",
+      "Vladikavkaz",
+      "North Ossetia Republic"
+    ],
+    "iso": "RU-SE",
+    "wikidata": "Q5237",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-TA",
+    "name": "Republic of Tatarstan",
+    "aliases": [
+      "Tatarstan",
+      "Tatar",
+      "Tataria",
+      "TA",
+      "Kazan"
+    ],
+    "iso": "RU-TA",
+    "wikidata": "Q5481",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-TY",
+    "name": "Republic of Tuva",
+    "aliases": [
+      "Tuva",
+      "Tyva",
+      "Tannu Tuva",
+      "TY",
+      "Respublika Tyva"
+    ],
+    "iso": "RU-TY",
+    "wikidata": "Q960",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-UD",
+    "name": "Udmurt Republic",
+    "aliases": [
+      "Udmurtia",
+      "Udmurt",
+      "UD",
+      "Izhevsk",
+      "Udmurtskaya Respublika"
+    ],
+    "iso": "RU-UD",
+    "wikidata": "Q5422",
+    "group": "Republics"
+  },
+  {
+    "id": "RU-ALT",
+    "name": "Altai Krai",
+    "aliases": [
+      "Altay Krai",
+      "ALT",
+      "Barnaul",
+      "Altayskiy Kray"
+    ],
+    "iso": "RU-ALT",
+    "wikidata": "Q5942",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-KAM",
+    "name": "Kamchatka Krai",
+    "aliases": [
+      "Kamchatka",
+      "Kamchatsky",
+      "KAM",
+      "Petropavlovsk-Kamchatsky",
+      "Petropavlovsk"
+    ],
+    "iso": "RU-KAM",
+    "wikidata": "Q7948",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-KHA",
+    "name": "Khabarovsk Krai",
+    "aliases": [
+      "Khabarovsk",
+      "Khabarovsky",
+      "KHA",
+      "Khab",
+      "Khabarovskiy Kray"
+    ],
+    "iso": "RU-KHA",
+    "wikidata": "Q7788",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-KDA",
+    "name": "Krasnodar Krai",
+    "aliases": [
+      "Krasnodar",
+      "Kuban",
+      "KDA",
+      "Krasnodarskiy Kray"
+    ],
+    "iso": "RU-KDA",
+    "wikidata": "Q3680",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-KYA",
+    "name": "Krasnoyarsk Krai",
+    "aliases": [
+      "Krasnoyarsk",
+      "Krasnoyarsky",
+      "KYA",
+      "Krasnoyarskiy Kray"
+    ],
+    "iso": "RU-KYA",
+    "wikidata": "Q6563",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-PER",
+    "name": "Perm Krai",
+    "aliases": [
+      "Perm",
+      "Permsky",
+      "PER"
+    ],
+    "iso": "RU-PER",
+    "wikidata": "Q5400",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-PRI",
+    "name": "Primorsky Krai",
+    "aliases": [
+      "Primorsky",
+      "Primorye",
+      "PRI",
+      "Vladivostok",
+      "Nakhodka",
+      "PRIM",
+      "Primorskiy Kray"
+    ],
+    "iso": "RU-PRI",
+    "wikidata": "Q4341",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-STA",
+    "name": "Stavropol Krai",
+    "aliases": [
+      "Stavropol",
+      "Stavropolsky",
+      "STA",
+      "Pyatigorsk",
+      "Stav",
+      "Stavropol Kray"
+    ],
+    "iso": "RU-STA",
+    "wikidata": "Q5207",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-ZAB",
+    "name": "Zabaykalsky Krai",
+    "aliases": [
+      "Zabaykalsky",
+      "Zabaikalsky",
+      "Transbaikal",
+      "ZAB",
+      "Zabay",
+      "Chita",
+      "Transbaikal Territory"
+    ],
+    "iso": "RU-ZAB",
+    "wikidata": "Q6838",
+    "group": "Krais"
+  },
+  {
+    "id": "RU-AMU",
+    "name": "Amur Oblast",
+    "aliases": [
+      "Amur",
+      "Amurskaya",
+      "AMU",
+      "Blagoveshchensk",
+      "Blagoveshchenskaya",
+      "Blago"
+    ],
+    "iso": "RU-AMU",
+    "wikidata": "Q6886",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-ARK",
+    "name": "Arkhangelsk Oblast",
+    "aliases": [
+      "Arkhangelsk",
+      "Arkhangelskaya",
+      "ARK"
+    ],
+    "iso": "RU-ARK",
+    "wikidata": "Q1875",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-AST",
+    "name": "Astrakhan Oblast",
+    "aliases": [
+      "Astrakhan",
+      "Astrakhanskaya",
+      "AST"
+    ],
+    "iso": "RU-AST",
+    "wikidata": "Q3941",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-BEL",
+    "name": "Belgorod Oblast",
+    "aliases": [
+      "Belgorod",
+      "Belgorodskaya",
+      "BEL",
+      "Belgo"
+    ],
+    "iso": "RU-BEL",
+    "wikidata": "Q3329",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-BRY",
+    "name": "Bryansk Oblast",
+    "aliases": [
+      "Bryansk",
+      "Bryanskaya",
+      "BRY"
+    ],
+    "iso": "RU-BRY",
+    "wikidata": "Q2810",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-CHE",
+    "name": "Chelyabinsk Oblast",
+    "aliases": [
+      "Chelyabinsk",
+      "Chelyabinskaya",
+      "CHE",
+      "Chelya"
+    ],
+    "iso": "RU-CHE",
+    "wikidata": "Q5714",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-IRK",
+    "name": "Irkutsk Oblast",
+    "aliases": [
+      "Irkutsk",
+      "Irkutskaya",
+      "IRK",
+      "Bratsk"
+    ],
+    "iso": "RU-IRK",
+    "wikidata": "Q6585",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-IVA",
+    "name": "Ivanovo Oblast",
+    "aliases": [
+      "Ivanovo",
+      "Ivanovskaya",
+      "IVA"
+    ],
+    "iso": "RU-IVA",
+    "wikidata": "Q2654",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KGD",
+    "name": "Kaliningrad Oblast",
+    "aliases": [
+      "Kaliningrad",
+      "Kaliningradskaya",
+      "KGD",
+      "Koenigsberg",
+      "Karaliaučius",
+      "Królewiec",
+      "Kunnegsgarbs",
+      "Kyonigsberg",
+      "Královec",
+      "Königsberg"
+    ],
+    "iso": "RU-KGD",
+    "wikidata": "Q1749",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KLU",
+    "name": "Kaluga Oblast",
+    "aliases": [
+      "Kaluga",
+      "Kaluzhskaya",
+      "KLU"
+    ],
+    "iso": "RU-KLU",
+    "wikidata": "Q2842",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KEM",
+    "name": "Kemerovo Oblast",
+    "aliases": [
+      "Kemerovo",
+      "Kemerovskaya",
+      "Kuzbass",
+      "KEM"
+    ],
+    "iso": "RU-KEM",
+    "wikidata": "Q6076",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KIR",
+    "name": "Kirov Oblast",
+    "aliases": [
+      "Kirov",
+      "Kirovskaya",
+      "KIR"
+    ],
+    "iso": "RU-KIR",
+    "wikidata": "Q5387",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KOS",
+    "name": "Kostroma Oblast",
+    "aliases": [
+      "Kostroma",
+      "Kostromskaya",
+      "KOS"
+    ],
+    "iso": "RU-KOS",
+    "wikidata": "Q2596",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KGN",
+    "name": "Kurgan Oblast",
+    "aliases": [
+      "Kurgan",
+      "Kurganskaya",
+      "KGN"
+    ],
+    "iso": "RU-KGN",
+    "wikidata": "Q5741",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-KRS",
+    "name": "Kursk Oblast",
+    "aliases": [
+      "Kursk",
+      "Kurskaya",
+      "KRS"
+    ],
+    "iso": "RU-KRS",
+    "wikidata": "Q3178",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-LEN",
+    "name": "Leningrad Oblast",
+    "aliases": [
+      "Leningrad",
+      "Leningradskaya",
+      "LEN",
+      "Lenin"
+    ],
+    "iso": "RU-LEN",
+    "wikidata": "Q2191",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-LIP",
+    "name": "Lipetsk Oblast",
+    "aliases": [
+      "Lipetsk",
+      "Lipetskaya",
+      "LIP"
+    ],
+    "iso": "RU-LIP",
+    "wikidata": "Q3510",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-MAG",
+    "name": "Magadan Oblast",
+    "aliases": [
+      "Magadan",
+      "Magadanskaya",
+      "MAG"
+    ],
+    "iso": "RU-MAG",
+    "wikidata": "Q7971",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-MOS",
+    "name": "Moscow Oblast",
+    "aliases": [
+      "Moskovskaya",
+      "Podmoskovye",
+      "MOS"
+    ],
+    "iso": "RU-MOS",
+    "wikidata": "Q1697",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-MUR",
+    "name": "Murmansk Oblast",
+    "aliases": [
+      "Murmansk",
+      "Murmanskaya",
+      "MUR"
+    ],
+    "iso": "RU-MUR",
+    "wikidata": "Q1759",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-NIZ",
+    "name": "Nizhny Novgorod Oblast",
+    "aliases": [
+      "Nizhny Novgorod",
+      "Nizhegorodskaya",
+      "Nizhny",
+      "NIZ"
+    ],
+    "iso": "RU-NIZ",
+    "wikidata": "Q2246",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-NGR",
+    "name": "Novgorod Oblast",
+    "aliases": [
+      "Novgorod",
+      "Novgorodskaya",
+      "NGR"
+    ],
+    "iso": "RU-NGR",
+    "wikidata": "Q2240",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-NVS",
+    "name": "Novosibirsk Oblast",
+    "aliases": [
+      "Novosibirsk",
+      "Novosibirskaya",
+      "NVS",
+      "Novo"
+    ],
+    "iso": "RU-NVS",
+    "wikidata": "Q5851",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-OMS",
+    "name": "Omsk Oblast",
+    "aliases": [
+      "Omsk",
+      "Omskaya",
+      "OMS"
+    ],
+    "iso": "RU-OMS",
+    "wikidata": "Q5835",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-ORE",
+    "name": "Orenburg Oblast",
+    "aliases": [
+      "Orenburg",
+      "Orenburgskaya",
+      "ORE",
+      "oren"
+    ],
+    "iso": "RU-ORE",
+    "wikidata": "Q5338",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-ORL",
+    "name": "Oryol Oblast",
+    "aliases": [
+      "Oryol",
+      "Orlovskaya",
+      "Orel",
+      "ORL",
+      "Orel Oblast"
+    ],
+    "iso": "RU-ORL",
+    "wikidata": "Q3129",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-PNZ",
+    "name": "Penza Oblast",
+    "aliases": [
+      "Penza",
+      "Penzenskaya",
+      "PNZ",
+      "pen"
+    ],
+    "iso": "RU-PNZ",
+    "wikidata": "Q5545",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-PSK",
+    "name": "Pskov Oblast",
+    "aliases": [
+      "Pskov",
+      "Pskovskaya",
+      "PSK"
+    ],
+    "iso": "RU-PSK",
+    "wikidata": "Q2218",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-ROS",
+    "name": "Rostov Oblast",
+    "aliases": [
+      "Rostov",
+      "Rostovskaya",
+      "ROS"
+    ],
+    "iso": "RU-ROS",
+    "wikidata": "Q3573",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-RYA",
+    "name": "Ryazan Oblast",
+    "aliases": [
+      "Ryazan",
+      "Ryazanskaya",
+      "RYA"
+    ],
+    "iso": "RU-RYA",
+    "wikidata": "Q2753",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-SAK",
+    "name": "Sakhalin Oblast",
+    "aliases": [
+      "Sakhalin",
+      "Sakhalinskaya",
+      "SAK"
+    ],
+    "iso": "RU-SAK",
+    "wikidata": "Q7797",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-SAM",
+    "name": "Samara Oblast",
+    "aliases": [
+      "Samara",
+      "Samarskaya",
+      "SAM",
+      "Stavropol-on-Volga"
+    ],
+    "iso": "RU-SAM",
+    "wikidata": "Q1727",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-SAR",
+    "name": "Saratov Oblast",
+    "aliases": [
+      "Saratov",
+      "Saratovskaya",
+      "SAR",
+      "Saratovskaya Oblast"
+    ],
+    "iso": "RU-SAR",
+    "wikidata": "Q5334",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-SMO",
+    "name": "Smolensk Oblast",
+    "aliases": [
+      "Smolensk",
+      "Smolenskaya",
+      "SMO"
+    ],
+    "iso": "RU-SMO",
+    "wikidata": "Q2347",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-SVE",
+    "name": "Sverdlovsk Oblast",
+    "aliases": [
+      "Sverdlovsk",
+      "Sverdlovskaya",
+      "SVE",
+      "Yekaterinburg",
+      "Ekaterinburg",
+      "Yeka",
+      "yek",
+      "Yekat"
+    ],
+    "iso": "RU-SVE",
+    "wikidata": "Q5462",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-TAM",
+    "name": "Tambov Oblast",
+    "aliases": [
+      "Tambov",
+      "Tambovskaya",
+      "TAM"
+    ],
+    "iso": "RU-TAM",
+    "wikidata": "Q3550",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-TOM",
+    "name": "Tomsk Oblast",
+    "aliases": [
+      "Tomsk",
+      "Tomskaya",
+      "TOM"
+    ],
+    "iso": "RU-TOM",
+    "wikidata": "Q5884",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-TUL",
+    "name": "Tula Oblast",
+    "aliases": [
+      "Tula",
+      "Tulskaya",
+      "TUL"
+    ],
+    "iso": "RU-TUL",
+    "wikidata": "Q2792",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-TVE",
+    "name": "Tver Oblast",
+    "aliases": [
+      "Tver",
+      "Tverskaya",
+      "TVE"
+    ],
+    "iso": "RU-TVE",
+    "wikidata": "Q2292",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-TYU",
+    "name": "Tyumen Oblast",
+    "aliases": [
+      "Tyumen",
+      "Tyumenskaya",
+      "TYU",
+      "Tyumenskaya Oblast’"
+    ],
+    "iso": "RU-TYU",
+    "wikidata": "Q5824",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-ULY",
+    "name": "Ulyanovsk Oblast",
+    "aliases": [
+      "Ulyanovsk",
+      "Ulyanovskaya",
+      "ULY",
+      "Ulya"
+    ],
+    "iso": "RU-ULY",
+    "wikidata": "Q5634",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-VLA",
+    "name": "Vladimir Oblast",
+    "aliases": [
+      "Vladimir",
+      "Vladimirskaya",
+      "VLA",
+      "Vladimirskaya Oblast’"
+    ],
+    "iso": "RU-VLA",
+    "wikidata": "Q2702",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-VGG",
+    "name": "Volgograd Oblast",
+    "aliases": [
+      "Volgograd",
+      "Volgogradskaya",
+      "VGG",
+      "Stalingrad",
+      "Volgo"
+    ],
+    "iso": "RU-VGG",
+    "wikidata": "Q3819",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-VLG",
+    "name": "Vologda Oblast",
+    "aliases": [
+      "Vologda",
+      "Vologodskaya",
+      "VLG"
+    ],
+    "iso": "RU-VLG",
+    "wikidata": "Q2015",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-VOR",
+    "name": "Voronezh Oblast",
+    "aliases": [
+      "Voronezh",
+      "Voronezhskaya",
+      "VOR"
+    ],
+    "iso": "RU-VOR",
+    "wikidata": "Q3447",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-YAR",
+    "name": "Yaroslavl Oblast",
+    "aliases": [
+      "Yaroslavl",
+      "Yaroslavskaya",
+      "YAR",
+      "Yaro"
+    ],
+    "iso": "RU-YAR",
+    "wikidata": "Q2448",
+    "group": "Oblasts"
+  },
+  {
+    "id": "RU-CHU",
+    "name": "Chukotka Autonomous Okrug",
+    "aliases": [
+      "Chukotka",
+      "Chukotsky",
+      "CHU"
+    ],
+    "iso": "RU-CHU",
+    "wikidata": "Q7984",
+    "group": "Autonomous Okrugs"
+  },
+  {
+    "id": "RU-KHM",
+    "name": "Khanty-Mansi Autonomous Okrug",
+    "aliases": [
+      "Khanty Mansi",
+      "Jugra",
+      "Yugra",
+      "Khantia Mansia",
+      "KHM",
+      "Khanty",
+      "Khanty-Mansi",
+      "Khanty-Mansiysk",
+      "Khanty-Mansiyskiy",
+      "Khanty-Mansiyskiy Avtonomnyy Okrug",
+      "Khanty-Mansiyskiy Avtonomnyy Okrug-Yugra",
+      "Khanty Mansi Autonomous Okrug",
+      "Mansi",
+      "Surgut"
+    ],
+    "iso": "RU-KHM",
+    "wikidata": "Q6320",
+    "group": "Autonomous Okrugs"
+  },
+  {
+    "id": "RU-NEN",
+    "name": "Nenets Autonomous Okrug",
+    "aliases": [
+      "Nenets",
+      "Nenetsky",
+      "NEN",
+      "Nenetskiy Avtonomnyy Okrug"
+    ],
+    "iso": "RU-NEN",
+    "wikidata": "Q2164",
+    "group": "Autonomous Okrugs"
+  },
+  {
+    "id": "RU-YAN",
+    "name": "Yamalo-Nenets Autonomous Okrug",
+    "aliases": [
+      "Yamalo Nenets",
+      "Yamal",
+      "YAN",
+      "Yamalo",
+      "Yamalo-Nenetskiy Avtonomnyy Okrug"
+    ],
+    "iso": "RU-YAN",
+    "wikidata": "Q6407",
+    "group": "Autonomous Okrugs"
+  },
+  {
+    "id": "RU-MOW",
+    "name": "Moscow",
+    "aliases": [
+      "Moskva",
+      "MOW",
+      "Moscow Federal City"
+    ],
+    "iso": "RU-MOW",
+    "wikidata": "Q649",
+    "group": "Federal Cities"
+  },
+  {
+    "id": "RU-SPE",
+    "name": "Saint Petersburg",
+    "aliases": [
+      "St Petersburg",
+      "SPb",
+      "Petersburg",
+      "SPE",
+      "Saint Petersburg Federal City"
+    ],
+    "iso": "RU-SPE",
+    "wikidata": "Q656",
+    "group": "Federal Cities"
+  },
+  {
+    "id": "RU-YEV",
+    "name": "Jewish Autonomous Oblast",
+    "aliases": [
+      "Jewish",
+      "Yevrey",
+      "Birobidzhan",
+      "YEV",
+      "JAO",
+      "Yevrey (Jewish) Autonomous Oblast"
+    ],
+    "iso": "RU-YEV",
+    "wikidata": "Q7730",
+    "group": "Autonomous Oblast"
+  }
+]
