@@ -1,5 +1,5 @@
 # Maps and presets
-Maps live in `maps.toml`, and what they're guessed against lives in a preset under `presets/`. Both paths can be moved with `MAPS_PATH` and `PRESETS_PATH`.
+Maps are in `maps.toml`. Each map uses a preset from `presets/`, which has the list of possible answers (e.g. countries). You can change both paths with `MAPS_PATH` and `PRESETS_PATH`.
 
 ## A map
 ```toml
@@ -11,30 +11,30 @@ provider = "google"                 # google, yandex, baidu, tencent or kakao
 preset = "russia"                   # a folder under presets/
 board = "russia"                    # optional: maps on one board share a leaderboard
 backdrop = "backdrops/russia.jpg"   # optional: the leaderboard's background, inside the preset folder
-format = "streak"                   # optional: streak (default), hedge or game, what !play starts on the map
-threshold = 16000                   # optional: what a hedge streak's last 5 rounds must make
+format = "streak"                   # optional: default format, streak (default), hedge or game
+threshold = 16000                   # optional: minimum score over the last 5 rounds in a hedge streak
 ```
 
-`default = "<map>"` at the top of the file picks the map a new channel starts on.
+`default = "<map>"` at the top of the file sets the map new channels start on.
 
-The provider is only a fallback: when GeoGuessr gives a round's pano, its id already says whose imagery it is.
+`provider` is only a fallback. It's used when GeoGuessr doesn't give a pano ID for the round.
 
-A map without a `board` gets its own leaderboard. Put maps on one board when their runs are fair to compare, like the three whole-country Russia maps.
+A map without a `board` gets its own leaderboard. Maps of similar difficulty can share one, like the three Russia maps on the `russia` board.
 
 ### Maps that cover one subdivision
 ```toml
 region = "RU-TUL"     # the preset's id for it
 format = "game"
-series = "extensive"  # optional: !play lists a series in one line
+series = "extensive"  # optional: groups maps into one line in !play
 ```
-A map with a `region` answers to every name the preset gives that subdivision, so `!play tula` and `!play kuban` both work. Such a map can't be played as a streak (there's only one answer), so it has to name another format.
+You can `!play` these maps with any alias of the subdivision, e.g. `!play tula` or `!play kuban`. They can't be played as a streak (there's only one answer), so you have to set `format` to something else.
 
 ## A preset
-A folder with two files:
+A preset is a folder with two files:
 
-* `places.json` - every answer: a stable `id`, a `name`, `aliases`, and optionally `iso`, `wikidata` and a `group` for `!regions`. `!addalias` writes here.
-* `preset.toml` - `level` (`subdivision` or `country`, what the answers are) and the `[wording]` players see: the help title, the `!map` link, what one answer is called.
+* `places.json` - All possible answers. Each has an `id` (don't change it later, rounds are saved with it), `name` and `aliases`, and optionally `iso`, `wikidata` and a `group` for `!regions`. `!addalias` saves here
+* `preset.toml` - `level` (`subdivision` or `country`) and `[wording]`, which is the text players see (the help title, the `!map` link, what to call an answer)
 
-Two presets ship: `russia` (federal subjects) and `countries` (every country, ISO 3166-1). To play another country's subdivisions, make a preset for it and point its maps at it.
+The bot comes with `russia` (federal subjects) and `countries` (ISO 3166-1). To play another country's subdivisions, make a preset for it and set it as the `preset` of your maps.
 
-Rounds are named by reverse geocoding (BigDataCloud), matched to the preset by ISO code or Wikidata id, so a preset should carry those where it can.
+The answer for a round comes from reverse geocoding (BigDataCloud), and is matched to the preset by ISO code or Wikidata ID. Make sure to include at least one of those for each answer.
