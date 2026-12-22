@@ -9,13 +9,11 @@ use streakbot_net::{Policy, endpoint};
 
 use crate::data::Context;
 
-/// Person players are on Discord: each one's display name and avatar, asked of Discord at most once an hour, with an
-/// avatar fetched again only once it changes, and one that failed to load not tried again until the next hour.
+/// Display names and avatars, looked up at most once an hour per user. Avatars are only fetched again if they change,
+/// and ones that failed to load are retried on the next hourly lookup.
 #[derive(Default)]
 pub struct DiscordUsers(Mutex<HashMap<UserId, Known>>);
 
-/// What Discord last said of a player: who they are, where their avatar is and whether it would not load, and when it
-/// said so.
 struct Known {
     person: Person,
     avatar_url: String,
@@ -23,7 +21,7 @@ struct Known {
     at: Instant,
 }
 
-/// Where fetching a player's avatar stands until the next hourly lookup.
+/// The state of a user's avatar until the next hourly lookup.
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Fetch {
     Due,
@@ -45,8 +43,7 @@ struct AvatarFile<'a> {
 impl DiscordUsers {
     const FRESH: Duration = Duration::from_secs(60 * 60);
 
-    /// Who each of `users` is that Discord could name, now or before: their nickname in the asking server, else their
-    /// own, and their avatar there when it could be fetched.
+    /// The name and avatar of each user, preferring the ones set in this server. Users Discord can't find are left out.
     pub async fn of(&self, ctx: Context<'_>, users: impl IntoIterator<Item = UserId>) -> HashMap<UserId, Person> {
         let users: HashSet<UserId> = users.into_iter().collect();
         let stale: Vec<UserId> = {
@@ -117,7 +114,7 @@ impl DiscordUsers {
     }
 }
 
-/// The player's display name and where their avatar is: as a member of the asking server, else as themselves.
+/// The user's name and avatar in this server, or their global ones if they aren't a member.
 async fn lookup(ctx: Context<'_>, user: UserId) -> Option<(String, String)> {
     let id = serenity::UserId::new(user.0);
     if let Some(guild) = ctx.guild_id() {
@@ -132,7 +129,7 @@ async fn lookup(ctx: Context<'_>, user: UserId) -> Option<(String, String)> {
         .map(|user| (user.display_name().to_owned(), small(&user.face())))
 }
 
-/// Discord's address for an avatar, asked for as a still 128-pixel PNG.
+/// The avatar's URL as a static 128px PNG.
 fn small(avatar: &str) -> String {
     let path = avatar.split_once('?').map_or(avatar, |(path, _)| path);
     let stem = path.rsplit_once('.').map_or(path, |(stem, _)| stem);

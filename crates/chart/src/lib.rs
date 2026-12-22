@@ -27,7 +27,7 @@ pub struct Accuracy {
 
 impl Accuracy {
     /// Rounds as (unix seconds, correct), oldest first. Rounds sharing a second are spread a microsecond apart.
-    /// There is no chart of nothing, so no rounds is `None`.
+    /// `None` if there are no rounds.
     pub fn new(rounds: impl IntoIterator<Item = (i64, bool)>) -> Option<Accuracy> {
         let rounds: Vec<_> = rounds.into_iter().collect();
         if rounds.is_empty() {

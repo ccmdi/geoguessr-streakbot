@@ -22,7 +22,7 @@ pub enum StoreError {
     Sql(#[from] rusqlite::Error),
     #[error("database task panicked")]
     Panicked,
-    #[error("the database is at version {0}, newer than this bot knows")]
+    #[error("the database is version {0}, which is newer than this version of the bot supports")]
     Newer(usize),
     #[error("migration failed: {0}")]
     Migration(String),

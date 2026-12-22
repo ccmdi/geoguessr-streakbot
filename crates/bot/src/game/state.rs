@@ -14,18 +14,17 @@ use streakbot_store::{
     history::{GuessRecord, Guessed, RunChange, SavedGame, Settled, Standing},
 };
 
-/// Rounds kept ready per channel; the round queue makes another game's worth whenever fewer are upcoming.
+/// How many rounds to keep ready. The round queue makes another game when there are fewer.
 const DEPTH: usize = 5;
 
-/// Where a channel's current round stands. Guesses count only while it is `Open`.
+/// Guesses only count while the round is `Open`.
 enum RoundState {
     Waiting(Wait),
     Posting(PreparedRound),
     Open(PreparedRound, HashMap<UserId, u8>),
 }
 
-/// Why a channel has no round: its rounds ran out, a reset is making new ones with a notice up until the first is
-/// posted, or making them failed and the channel was told.
+/// Why there's no round: the queue ran out, a reset is generating new ones, or generating failed and the channel was told.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum Wait {
     Dry,
@@ -33,11 +32,11 @@ enum Wait {
     Warned,
 }
 
-/// Which reset a channel's rounds are made for. Rounds, failures and notices of an earlier one are ignored.
+/// Goes up with every reset, so rounds and errors from before it are ignored.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub struct Generation(u64);
 
-/// Which round of a channel is posted. A picture made for an earlier one is dropped.
+/// Goes up with every round, so images made for an earlier one are dropped.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub struct Serial(u64);
 
@@ -131,8 +130,7 @@ pub(super) fn send(message: impl Into<Message>) -> Effect {
     Effect::Send(Box::new(message.into()))
 }
 
-/// What a new game changes besides its rounds: nothing (the run goes on), the run (it ends), or what the channel plays,
-/// which ends the run too.
+/// `Fix` keeps the run. The others end it.
 #[derive(Clone, Debug)]
 pub enum Reset {
     Fix,
@@ -158,7 +156,8 @@ impl GameState {
         use Demand::*;
         use Effect::*;
         let mut effects = Vec::new();
-        let one = &self.map.preset.wording.noun.one;
+        let noun = &self.map.preset.wording.noun;
+        let (one, many) = (&noun.one, &noun.many);
         match event {
             Event::Save => return vec![self.save()],
             Event::Failed(generation) => {
@@ -169,7 +168,7 @@ impl GameState {
                     effects.extend((wait == Wait::Generating).then_some(ClearNotice(generation)));
                     self.round = RoundState::Waiting(Wait::Warned);
                     effects.push(send(
-                        "New rounds failed to load. Retrying; a moderator can also `!fix`.",
+                        "Failed to load new rounds, retrying. A moderator can also use `!fix`.",
                     ));
                 }
                 return effects;
@@ -249,7 +248,7 @@ impl GameState {
                         let playing = playing(&setup);
                         if !setup.playable() {
                             let (name, one) = (&setup.map.name, &setup.map.preset.wording.noun.one);
-                            let refusal = format!("{name} covers one {one}, so it has no streak.");
+                            let refusal = format!("{name} only covers one {one}, so it can't be played as a streak.");
                             return vec![Reply(Say(Color::Red, refusal))];
                         }
                         if setup == self.setup() {
@@ -277,19 +276,19 @@ impl GameState {
                 return vec![if self.run.renumber(number) {
                     self.save()
                 } else {
-                    Reply(Say(Color::Red, "A game has no streak to set.".into()))
+                    Reply(Say(Color::Red, "There's no streak to set in a game.".into()))
                 }];
             }
             Event::Encore => {
                 return match self.round {
-                    RoundState::Waiting(_) => vec![send("No round right now.")],
+                    RoundState::Waiting(_) => vec![send("No active round!")],
                     RoundState::Posting(_) => vec![],
                     RoundState::Open(ref round, _) => self.post(round),
                 };
             }
             Event::Posted { serial, spin, uploaded } => {
                 if uploaded.is_err() {
-                    effects.push(send(say!(red "The picture failed to upload. Try `!pic`.")));
+                    effects.push(send(say!(red "Failed to upload the image. Use `!pic` to try again.")));
                 }
                 if self.serial != serial {
                     return effects;
@@ -319,14 +318,16 @@ impl GameState {
                 };
                 let round = &prepared.round;
                 let spent = attempts.get(&user).copied().unwrap_or_default();
-                let coordinates = || send(say!(red "Guess the spot: `!g lat, lng`."));
+                let coordinates = || send(say!(red "Please provide coordinates: `!g lat, lng`."));
                 let guess = match text {
                     None => None,
                     Some(text) => match Guess::read(text, &regions) {
                         Some(guess) => Some(guess),
                         None if matches!(self.run, Run::Points(_)) => return vec![coordinates()],
-                        None if text.is_empty() => return vec![send(say!(red "Guess with `!g <{one}>`."))],
-                        None => return vec![send(say!(red "No {one} is called that. `!regions` lists them."))],
+                        None if text.is_empty() => {
+                            return vec![send(say!(red "Please provide a guess: `!g <{one}>`."))];
+                        }
+                        None => return vec![send(say!(red "Invalid {one}. Use `!regions` to see all {many}."))],
                     },
                 };
                 let (run, outcome) = match self.run.play(guess, round, spent) {
@@ -712,8 +713,8 @@ pub(super) mod tests {
     #[test]
     fn refusals_keep_the_round_open() {
         let mut state = open_state();
-        assert!(refusal(&mut state, "").starts_with("Guess with"));
-        assert!(refusal(&mut state, "atlantis").starts_with("No "));
+        assert!(refusal(&mut state, "").starts_with("Please provide a guess"));
+        assert!(refusal(&mut state, "atlantis").starts_with("Invalid "));
         assert_eq!(reaction(&mut state, ALICE, "0, 0"), Reaction::Cross);
         assert!(matches!(state.round, RoundState::Open(..)));
     }
@@ -724,7 +725,7 @@ pub(super) mod tests {
         state.transition(Event::Reset(switching("game")));
         next(&mut state);
         for text in ["", "atlantis", "moscow", "55.7 37.6 1"] {
-            assert!(refusal(&mut state, text).starts_with("Guess the spot"));
+            assert!(refusal(&mut state, text).starts_with("Please provide coordinates"));
         }
         assert!(matches!(state.round, RoundState::Open(..)));
     }
@@ -788,7 +789,7 @@ pub(super) mod tests {
         let mut state = open_state();
         state.transition(Event::Reset(switching("hedge")));
         next(&mut state);
-        assert!(refusal(&mut state, "moscow").starts_with("Guess the spot"));
+        assert!(refusal(&mut state, "moscow").starts_with("Please provide coordinates"));
         let result = play(&mut state, ALICE, Some("55.7, 37.6")).unwrap();
         assert!(matches!(result, Outcome::Scored { points, .. } if points.perfect()));
         assert_eq!(state.saved().streak, 1);
@@ -1077,7 +1078,7 @@ pub(super) mod tests {
         for words in ["streak", "nm streak", "tula streak"] {
             let refused = restored.transition(Event::Reset(switching(words)));
             assert!(
-                matches!(&refused[..], [Reply(Say(Color::Red,t))] if t=="An Extensive Tula covers one subdivision, so it has no streak.")
+                matches!(&refused[..], [Reply(Say(Color::Red,t))] if t=="An Extensive Tula only covers one subdivision, so it can't be played as a streak.")
             );
         }
         assert_eq!(restored.generation, Generation(0));

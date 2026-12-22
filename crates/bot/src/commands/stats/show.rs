@@ -13,21 +13,20 @@ use crate::reply::{Color, Message, say};
 /// Discord's limit on an embed description or field value, counted in characters.
 const PAGE: usize = 1024;
 
-/// Who a stats answer is for: the player's display name, and the preset whose words it speaks.
+/// Who asked for the stats, and the preset to word them with.
 pub(super) struct Asker {
     pub name: String,
     pub preset: Arc<Preset>,
 }
 
 impl Asker {
-    /// The player's name, and what one answer and several are called.
     fn words(&self) -> (&str, &str, &str) {
         let noun = &self.preset.wording.noun;
         (&self.name, &noun.one, &noun.many)
     }
 }
 
-/// A stats report turned into the messages that answer the command for its asker.
+/// Turns a stats report into Discord messages.
 pub(super) trait Show: Report {
     fn show(self, query: &Self::Query, asker: &Asker) -> Result<Vec<Message>, Error>;
 }
@@ -155,7 +154,7 @@ impl Show for Subdivisions {
     }
 }
 
-/// Lines (each ending in a newline) packed in order into pages of at most [`PAGE`] characters.
+/// Splits lines into pages of at most [`PAGE`] characters.
 pub(super) fn pages(lines: impl IntoIterator<Item = String>) -> Vec<String> {
     let mut pages = Vec::new();
     let (mut page, mut length) = (String::new(), 0);

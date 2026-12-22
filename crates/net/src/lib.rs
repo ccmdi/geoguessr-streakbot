@@ -16,7 +16,7 @@ use tokio::sync::Semaphore;
 /// client holds its own connection and requests spread round-robin.
 const CONNECTIONS: usize = 8;
 
-/// The statuses that mean a service is overloaded or wedged rather than refusing the request.
+/// Statuses worth retrying: the service is overloaded or broken, not refusing the request.
 pub const TRANSIENT: &[u16] = &[408, 429, 500, 502, 503, 504];
 
 /// How hard an endpoint may be pushed. The name is its lane: every endpoint with the same name shares one limit of
@@ -62,7 +62,7 @@ pub trait Endpoint: Sync {
 
 #[derive(Debug, thiserror::Error)]
 pub enum Error {
-    #[error("{endpoint} answered {status}")]
+    #[error("{endpoint} returned {status}")]
     Status {
         endpoint: &'static str,
         status: u16,
@@ -73,7 +73,7 @@ pub enum Error {
         endpoint: &'static str,
         source: reqwest::Error,
     },
-    #[error("{endpoint} sent an unreadable answer: {source}")]
+    #[error("{endpoint} returned an invalid response: {source}")]
     Decode {
         endpoint: &'static str,
         source: serde_json::Error,
@@ -90,7 +90,7 @@ impl Error {
     }
 }
 
-/// The name every request goes out under: Google turns away some requests that name no client.
+/// Google rejects some requests without a user agent.
 const CLIENT: &str = concat!("streakbot/", env!("CARGO_PKG_VERSION"));
 
 /// The HTTP/2 client pool and the lanes every endpoint runs in.
@@ -176,7 +176,7 @@ impl Net {
             .await
             .map_err(http)?;
         let status = response.status();
-        tracing::debug!("{name} answered {status} over {:?}", response.version());
+        tracing::debug!("{name} returned {status} over {:?}", response.version());
         if !status.is_success() {
             return Err(Error::Status {
                 endpoint: name,
@@ -280,7 +280,7 @@ mod tests {
         let (host, seen) = serve(&[404, 200]).await;
         let error = Net::default().run(Probe { host: &host, path: "b" }).await.unwrap_err();
         assert!(matches!(error, Error::Status { status: 404, ref body, .. } if body.contains("GET /b")));
-        assert_eq!(error.to_string(), "quick answered 404");
+        assert_eq!(error.to_string(), "quick returned 404");
         assert_eq!(seen.load(Ordering::SeqCst), 1);
     }
 

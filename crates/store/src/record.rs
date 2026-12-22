@@ -22,13 +22,13 @@ pub trait Record: Row {
     fn values(&self) -> Vec<&dyn ToSql>;
     fn key(key: &Self::Key) -> Vec<&dyn ToSql>;
 
-    /// Adds the row and answers its rowid.
+    /// Adds the row and returns its rowid.
     fn insert(&self, conn: &Connection) -> rusqlite::Result<i64> {
         conn.prepare_cached(Self::INSERT)?.execute(&*self.values())?;
         Ok(conn.last_insert_rowid())
     }
 
-    /// Adds the row, or updates the row it collides with on its unique columns (else its key), and answers
+    /// Adds the row, or updates the row it collides with on its unique columns (else its key), and returns
     /// that row's rowid.
     fn put(&self, conn: &Connection) -> rusqlite::Result<i64> {
         conn.prepare_cached(Self::PUT)?

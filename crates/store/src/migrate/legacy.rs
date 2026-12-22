@@ -1,4 +1,4 @@
-//! The one place that knows the legacy database: `game_state` with its JSON blobs, `maps`, `rounds`, `streaks`,
+//! The Python bot's database: `game_state` with its JSON blobs, `maps`, `rounds`, `streaks`,
 //! `streak_participants`, `five_k_guesses` and two views.
 
 use rusqlite::{Connection, Transaction};
@@ -162,7 +162,7 @@ WHERE ended IS NULL AND id IS NOT (
     ORDER BY open.id DESC LIMIT 1
 );";
 
-/// What the move must have produced: each count from the new tables against the same count taken from the old.
+/// Row counts that should match between the new and old tables.
 const CHECKS: [(&str, &str, &str); 5] = [
     ("guesses", "SELECT COUNT(*) FROM guesses", "SELECT COUNT(*) FROM kept"),
     (
@@ -189,7 +189,7 @@ const CHECKS: [(&str, &str, &str); 5] = [
     ),
 ];
 
-/// Legacy participant rows whose count of right guesses the guesses themselves do not bear out.
+/// Legacy participant rows whose count doesn't match their guesses.
 const DRIFT: &str = "
 SELECT COUNT(*) FROM legacy_streak_participants lp
 JOIN runs ON runs.id = lp.streak_id
@@ -262,7 +262,7 @@ pub(super) fn lift(tx: &Transaction, default: &Map) -> Result<()> {
         |row| row.get(0),
     )?;
     let drift: i64 = tx.query_row(DRIFT, [], |row| row.get(0))?;
-    tracing::info!("Left {left} legacy rounds behind; {drift} legacy participant counts differ from their guesses");
+    tracing::info!("Skipped {left} legacy rounds, {drift} legacy participant counts don't match their guesses");
     tx.execute_batch("DROP TABLE kept; DROP TABLE renamed")?;
     for table in TABLES.iter().rev() {
         tx.execute_batch(&format!("DROP TABLE legacy_{table}"))?;

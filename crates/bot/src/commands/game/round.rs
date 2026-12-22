@@ -37,7 +37,7 @@ pub async fn streak(ctx: Context<'_>) -> Result<(), Error> {
 pub async fn participants(ctx: Context<'_>) -> Result<(), Error> {
     let participants = game(ctx)?.history().participants().await?;
     if participants.is_empty() {
-        say!(ctx, "Nobody has played this run yet.");
+        say!(ctx, "No participants yet!");
         return Ok(());
     }
     let listed = participants

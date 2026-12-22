@@ -76,7 +76,7 @@ impl Outcome {
     }
 }
 
-/// What a channel plays, in a line: `**A Balanced Russia** · NM · Streak`.
+/// The current setup in one line: `**A Balanced Russia** · NM · Streak`.
 pub fn playing(setup: &Setup) -> String {
     let (map, mode, format) = (
         &setup.map.name,
@@ -86,7 +86,6 @@ pub fn playing(setup: &Setup) -> String {
     format!("**{map}** · {mode} · {format}")
 }
 
-/// The message a channel shows while it makes new rounds.
 pub(super) fn generating() -> Message {
     say!(purple "Generating...").into()
 }
@@ -96,7 +95,7 @@ pub(super) fn game_over(number: i64) -> CreateEmbed {
     say!(blue "Game Over" => "Total: **{total}** points")
 }
 
-/// The gold embed for a run that ended in the top five of its format on its board, overall or among its team.
+/// The announcement for a run that made the top 5, overall or in solo/assisted.
 pub(super) fn trophy(format: Format, standing: Standing) -> Option<CreateEmbed> {
     let team = format!("in {}", standing.team);
     let places: Vec<(u32, &str)> = [(standing.overall, "overall"), (standing.within, &team)]

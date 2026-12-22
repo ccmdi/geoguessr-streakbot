@@ -12,14 +12,13 @@ pub enum Refusal {
     Coordinates,
 }
 
-/// Rounds a hedge streak's window spans.
+/// How many of the last rounds count toward a hedge streak's score.
 const WINDOW: usize = 5;
-/// Rounds in a game.
 const ROUNDS: usize = 5;
-/// Spot guesses each player has per streak round.
+/// 5k attempts per player per round.
 pub const SPOT_ATTEMPTS: u8 = 5;
 
-/// The run a channel is on, by the rules of its format.
+/// A channel's current run.
 #[derive(Clone, Debug, PartialEq)]
 pub enum Run {
     /// Right guesses in a row.
@@ -29,8 +28,7 @@ pub enum Run {
 
 #[derive(Clone, Debug, PartialEq)]
 pub enum Scorecard {
-    /// Rounds survived, the points of the last rounds played (at most five), and what five must make on the map; the
-    /// round that sinks them ends the streak without counting.
+    /// Ends when the last 5 rounds score below the threshold. The round that ends it doesn't count as survived.
     Hedge {
         survived: i64,
         window: VecDeque<Points>,
@@ -42,18 +40,18 @@ pub enum Scorecard {
     },
 }
 
-/// How a round was settled.
+/// How a round ended.
 #[derive(Clone, Debug, PartialEq)]
 pub enum Outcome {
-    /// A streak's region named right, right to the spot (a 5k), or wrong.
+    /// A correct region in a streak. `exact` is set for a 5k.
     Right {
         streak: i64,
         exact: Option<Meters>,
     },
     Wrong(RegionId),
-    /// A streak given up.
+    /// A skip in a streak.
     Given,
-    /// A hedge or game round: its points, the spot guessed (nothing when skipped), and where it left the run.
+    /// A hedge or game round. `guess` is empty if it was skipped.
     Scored {
         points: Points,
         guess: Option<Coord>,
@@ -62,7 +60,6 @@ pub enum Outcome {
 }
 
 impl Run {
-    /// A fresh run of `format` on `map`, whose threshold a hedge streak keeps.
     pub fn new(map: &Map, format: Format) -> Run {
         Run::restore(map, format, 0, Vec::new())
     }
@@ -90,7 +87,7 @@ impl Run {
         }
     }
 
-    /// What the channel shows and saves: right guesses, rounds survived, or rounds played of the game.
+    /// Correct guesses in a streak, rounds survived in a hedge streak, or rounds played in a game.
     pub fn count(&self) -> i64 {
         match self {
             Run::Streak(count) | Run::Points(Hedge { survived: count, .. }) => *count,
@@ -98,7 +95,7 @@ impl Run {
         }
     }
 
-    /// Sets a streak's or hedge streak's count. A game has none to set.
+    /// Returns false for a game, since it has no streak to set.
     pub fn renumber(&mut self, number: i64) -> bool {
         match self {
             Run::Streak(count) | Run::Points(Hedge { survived: count, .. }) => {

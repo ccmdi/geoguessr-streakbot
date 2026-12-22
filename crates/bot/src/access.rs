@@ -3,7 +3,7 @@ use crate::reply::Reaction;
 
 const MOD_ROLE: &str = "Mod";
 
-/// How much a command's author may do: mods repair games and add aliases, admins also skip cooldowns.
+/// Mods can fix games and add aliases. Admins can do everything and skip cooldowns.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum Permission {
     Member,
@@ -37,7 +37,6 @@ impl Permission {
     }
 }
 
-/// Command check: a mod or an admin. Anyone else gets a lock.
 pub async fn moderator(ctx: Context<'_>) -> Result<bool, Error> {
     let allowed = Permission::of(ctx) >= Permission::Mod;
     if !allowed {

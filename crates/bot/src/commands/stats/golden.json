@@ -472,7 +472,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `map:atlantis`. Use `!play` to see available maps."
     }
    }
   ]
@@ -490,7 +490,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `map:atlantis`. Use `!play` to see available maps."
     }
    }
   ]
@@ -508,7 +508,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `mode:moving`. Use `!play` to see available maps."
     }
    }
   ]
@@ -526,7 +526,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `mode:moving`. Use `!play` to see available maps."
     }
    }
   ]
@@ -1215,7 +1215,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `map:atlantis`. Use `!play` to see available maps."
     }
    }
   ]
@@ -1233,7 +1233,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `map:atlantis`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `map:atlantis`. Use `!play` to see available maps."
     }
    }
   ]
@@ -1251,7 +1251,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `mode:moving`. Use `!play` to see available maps."
     }
    }
   ]
@@ -1269,7 +1269,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `mode:moving`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `mode:moving`. Use `!play` to see available maps."
     }
    }
   ]
@@ -2228,7 +2228,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `map:none`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `map:none`. Use `!play` to see available maps."
     }
    }
   ]
@@ -2246,7 +2246,7 @@
      "title": null,
      "color": 15158332,
      "fields": [],
-     "description": "Nothing is called `map:none`. `!play` lists the maps."
+     "description": "Invalid map, mode or format: `map:none`. Use `!play` to see available maps."
     }
    }
   ]

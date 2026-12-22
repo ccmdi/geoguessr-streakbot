@@ -2,7 +2,7 @@ use std::f64::consts::PI;
 
 use crate::{GeoError, Result};
 
-/// The widest image side a provider is believed: past it, the size it reports is malformed.
+/// Anything larger than this is treated as a malformed response.
 const MOST_PIXELS: u32 = 1 << 16;
 
 /// One tile of a pano's image, by column and row.
@@ -59,7 +59,7 @@ impl Sphere {
         let [cols, rows] = tiles;
         let [width, height] = tile;
         let size = cols.checked_mul(width).zip(rows.checked_mul(height));
-        let (width, height) = size.ok_or(GeoError::Shape("a sane image size"))?;
+        let (width, height) = size.ok_or(GeoError::Shape("a valid image size"))?;
         Sphere::whole([width, height], tile)
     }
 
@@ -73,7 +73,7 @@ impl Sphere {
         let sane = |side: u32, least: u32| (least..=MOST_PIXELS).contains(&side);
         match tile.iter().all(|side| sane(*side, 1)) && [size[0], size[1], height].iter().all(|side| sane(*side, 2)) {
             true => Ok(Sphere { size, tile, height }),
-            false => Err(GeoError::Shape("a sane image size")),
+            false => Err(GeoError::Shape("a valid image size")),
         }
     }
 

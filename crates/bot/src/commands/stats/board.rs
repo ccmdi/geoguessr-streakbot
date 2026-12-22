@@ -9,7 +9,7 @@ use streakbot_store::stats::{Leaderboard, LeaderboardRow};
 use crate::data::{Context, Error, game};
 use crate::reply::say;
 
-/// The top runs of the channel's board, format and mode, or of the board, format, mode and filter its words name, drawn.
+/// Defaults to the channel's current board, format and mode.
 #[command(alias(lb, record, records, top), cooldown = user(1s))]
 async fn leaderboard(ctx: Context<'_>, args: Vec<String>) -> Result<(), Error> {
     let game = game(ctx)?;
@@ -31,8 +31,7 @@ async fn leaderboard(ctx: Context<'_>, args: Vec<String>) -> Result<(), Error> {
     Ok(())
 }
 
-/// What the leaderboard picture shows: the board's title, what it ranks, and each run with its players as Discord
-/// shows them, or by id and no avatar where Discord gave nothing.
+/// Players Discord returned nothing for are shown by id, without an avatar.
 pub(super) fn leaderboard_image(
     board: &Leaderboard,
     rows: &[LeaderboardRow],

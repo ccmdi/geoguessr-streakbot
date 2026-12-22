@@ -13,7 +13,7 @@ pub async fn help(ctx: Context<'_>) -> Result<(), Error> {
     Ok(())
 }
 
-/// The commands a player reaches for, grouped and commonest first, in the preset's words and the channel's format.
+/// The most used commands, worded for the channel's preset and format.
 fn embed(preset: &Preset, maps: &Maps, format: Format) -> CreateEmbed {
     let (one, many) = (&preset.wording.noun.one, &preset.wording.noun.many);
     let example = maps
@@ -22,58 +22,60 @@ fn embed(preset: &Preset, maps: &Maps, format: Format) -> CreateEmbed {
         .find_map(word)
         .unwrap_or("map");
     let guess = match format {
-        Format::Streak => format!("`!g <{one}>` - Guess the round\n`!g lat, lng` - Go for the 5k"),
-        Format::Hedge | Format::Game => "`!g lat, lng` - Guess the spot".to_owned(),
+        Format::Streak => {
+            format!("`!g <{one}>` - Guess the current round\n`!g lat, lng` - Guess the exact location (5k)")
+        }
+        Format::Hedge | Format::Game => "`!g lat, lng` - Guess the exact location".to_owned(),
     };
     let play = format!(
         "{guess}
-`!skip` - Skip the round
-`!pic` - Post the picture again
-`!play <map> <nm|nmpz> <streak|hedge|game>` - Change any of them, or list maps"
+`!skip` - Skip the current round
+`!pic` - Show the picture again
+`!play <map> <nm|nmpz> <streak|hedge|game>` - Switch game (or list maps)"
     );
     let link = match preset.wording.link {
-        Some(_) => "\n`!map` - Link to the map",
+        Some(_) => "\n`!map` - Get a link to the map",
         None => "",
     };
-    let look = format!(
-        "`!s` - The current run
-`!c` - Compass
-`!p` - Who's playing
-`!a <{one}>` - Every name for a {one}
-`!regions` - All {many}{link}"
+    let utility = format!(
+        "`!s` - Show the current run
+`!c` - Show the compass
+`!p` - Show all participants in the current run
+`!a <{one}>` - Show all aliases for a {one}
+`!regions` - List all {many}{link}"
     );
     let stats = format!(
         "`!stats` - Your stats (`!stats global` for everyone)
 `!lb` - Leaderboard (`!lb solo`, `!lb game`, `!lb <map>`)
-`!stats chart` - Your accuracy over time (`!stats chart 30` for 30 days)
+`!stats chart` - Your accuracy over time (`!stats chart 30` for last 30 days)
 `!stats subdivisions` - Your best and worst {many}
-`!best` - The {many} you lead (`!best g` for every leader)
+`!best` - The {many} you're the best at (`!best g` for everyone)
 `!all` - Your accuracy in every {one}
 `!5k` - Your 5Ks"
     );
     let filters = format!(
-        "`{example}` or `map:{example}` - One map
-`nm`, `nmpz` or `mode:nm` - One mode (without one, NM is left out)
-`solo` or `assisted` - Only solo or only team runs
-`all` - Every run, not just each team's best"
+        "`{example}` or `map:{example}` - Filter by map
+`nm`, `nmpz` or `mode:nm` - Filter by mode (stats leave out NM by default)
+`solo` or `assisted` - Only solo or assisted runs
+`all` - Show all runs (not just top per player)"
     );
-    let admin = format!(
-        "`!start` - Start over, ending the run
-`!fix` - Unstick the game, keeping the run
-`!setstreak <n>` - Set the streak (never ranked)
-`!addalias <{one}> <name>` - Add a name for a {one}"
+    let moderation = format!(
+        "`!start` - Start a new game (resets the run)
+`!fix` - If something breaks, get a new round (keeps the run)
+`!setstreak <n>` - Set the streak (won't count for the leaderboard)
+`!addalias <{one}> <alias>` - Add an alias for a {one}"
     );
     Color::Blue
         .embed()
         .title(&preset.wording.title)
-        .field("Play", play, false)
-        .field("Look", look, false)
+        .field("Game", play, false)
+        .field("Utility", utility, false)
         .field("Stats", stats, false)
         .field("Filters", filters, false)
-        .field("Admin", admin, false)
+        .field("Moderation", moderation, false)
 }
 
-/// A single word a stats filter can name the map by: its first such alias, else its name if that is one word.
+/// The first name of the map that's a single word, so it works as an example filter.
 fn word(map: &Map) -> Option<&str> {
     map.aliases
         .iter()
@@ -106,19 +108,17 @@ mod tests {
         assert_eq!(json["title"], "Russia Streaks");
         let fields = fields(preset, Format::Streak);
         let names: Vec<&str> = fields.iter().map(|(name, _)| name.as_str()).collect();
-        assert_eq!(names, ["Play", "Look", "Stats", "Filters", "Admin"]);
-        assert!(
-            fields[0]
-                .1
-                .starts_with("`!g <subdivision>` - Guess the round\n`!g lat, lng` - Go for the 5k\n")
-        );
+        assert_eq!(names, ["Game", "Utility", "Stats", "Filters", "Moderation"]);
+        assert!(fields[0].1.starts_with(
+            "`!g <subdivision>` - Guess the current round\n`!g lat, lng` - Guess the exact location (5k)\n"
+        ));
         assert!(
             fields[1]
                 .1
-                .ends_with("`!regions` - All subdivisions\n`!map` - Link to the map")
+                .ends_with("`!regions` - List all subdivisions\n`!map` - Get a link to the map")
         );
         assert!(fields[2].1.ends_with("`!5k` - Your 5Ks"));
-        assert!(fields[3].1.starts_with("`abr` or `map:abr` - One map\n"));
+        assert!(fields[3].1.starts_with("`abr` or `map:abr` - Filter by map\n"));
         let lines: Vec<&str> = fields.iter().flat_map(|(_, value)| value.lines()).collect();
         assert!(lines.len() <= 30);
         assert!(lines.iter().all(|line| line.chars().count() <= 80), "a line runs long");
@@ -132,7 +132,7 @@ mod tests {
             assert!(
                 fields(preset, format)[0]
                     .1
-                    .starts_with("`!g lat, lng` - Guess the spot\n`!skip`")
+                    .starts_with("`!g lat, lng` - Guess the exact location\n`!skip`")
             );
         }
     }
@@ -142,6 +142,6 @@ mod tests {
         let presets = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../presets");
         let preset = Preset::load(&presets.join("countries")).unwrap();
         let look = &fields(&preset, Format::Streak)[1].1;
-        assert!(look.ends_with("`!regions` - All countries"));
+        assert!(look.ends_with("`!regions` - List all countries"));
     }
 }

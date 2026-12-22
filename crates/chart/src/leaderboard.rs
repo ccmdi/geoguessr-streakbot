@@ -39,7 +39,7 @@ pub struct Player {
     pub rounds: i64,
 }
 
-/// A player as Discord shows them: their display name, and their avatar when it could be had.
+/// A player as Discord shows them: their display name, and their avatar if it loaded.
 #[derive(Clone, Debug, PartialEq)]
 pub struct Person {
     pub name: String,
@@ -187,7 +187,7 @@ fn date(started: i64) -> String {
         .unwrap_or_default()
 }
 
-/// What a run's number counts, said once over the numbers.
+/// The heading of the number column.
 fn unit(format: Format) -> &'static str {
     match format {
         Format::Streak => "Streak",
@@ -275,7 +275,7 @@ enum Disc<'a> {
 impl Stack {
     const SHOWN: usize = 4;
 
-    /// Draws the stack from `x`, centered on `middle`; answers where it ends.
+    /// Draws the stack from `x`, centered on `middle`. Returns where it ends.
     fn draw(&self, canvas: &mut Pixmap, players: &[Player], [x, middle]: [f32; 2]) -> f32 {
         let shown = match players.len() > Stack::SHOWN {
             true => Stack::SHOWN,
@@ -329,7 +329,7 @@ fn initial(name: &str) -> String {
         .map_or_else(|| "?".to_owned(), |first| first.to_uppercase().collect())
 }
 
-/// The board's picture: the whole canvas behind the text, and lending its hue.
+/// The board's backdrop, which also sets the accent color.
 struct Backdrop(RgbImage);
 
 impl Backdrop {
@@ -337,8 +337,8 @@ impl Backdrop {
         image::open(file).ok().map(|picture| Backdrop(picture.into_rgb8()))
     }
 
-    /// The picture's most prominent hue at one lightness and strength, so it reads on the dark ground; `None` when it
-    /// has no clear color.
+    /// The backdrop's main hue, at a fixed lightness and chroma so it's readable on the dark background. `None` if it has
+    /// no clear color.
     fn accent(&self) -> Option<[u8; 4]> {
         const BINS: usize = 24;
         let mut bins = [(0.0, Oklab { l: 0.0, a: 0.0, b: 0.0 }); BINS];
@@ -361,9 +361,8 @@ impl Backdrop {
         Some([r, g, b, 255])
     }
 
-    /// The picture filling the canvas edge to edge, cropped to cover it and softened, under a scrim of the ground
-    /// colour: heaviest on the left where the text starts and over the table below, lightest at the top right, so the
-    /// flag stays itself while the type reads.
+    /// The backdrop, cropped to fill the canvas, blurred and darkened. It's darkest on the left and over the table so
+    /// the text is readable, and lightest at the top right so you can still see the flag.
     fn cover(&self, canvas: &mut Pixmap) {
         let [width, height] = [canvas.width() as usize, canvas.height() as usize];
         let [picture_w, picture_h] = [self.0.width() as usize, self.0.height() as usize];
@@ -495,7 +494,7 @@ fn soften(picture: &[[f32; 3]], width: usize) -> Vec<[f32; 3]> {
     pass(&pass(picture, [1, 0]), [0, 1])
 }
 
-/// The accent rising faintly from the top of the canvas, strongest at the right, gone by the leading number.
+/// A faint accent glow from the top of the canvas, strongest on the right.
 fn glow(canvas: &mut Pixmap, [r, g, b, _]: [u8; 4]) {
     let across: Vec<f32> = (0..WIDTH)
         .map(|x| 0.4 + 0.6 * smoothstep(0.0, 1.0, x as f32 / WIDTH as f32))

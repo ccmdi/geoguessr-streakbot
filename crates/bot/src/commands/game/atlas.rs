@@ -9,7 +9,7 @@ use crate::reply::{Color, Reaction, say};
 pub async fn map(ctx: Context<'_>) -> Result<(), Error> {
     let preset = game(ctx)?.preset().await;
     let Some(link) = &preset.wording.link else {
-        say!(ctx, "No map link for this map.");
+        say!(ctx, "This map doesn't have a link.");
         return Ok(());
     };
     let link = CreateMessage::new()
@@ -37,13 +37,13 @@ pub async fn regions(ctx: Context<'_>) -> Result<(), Error> {
 #[command(alias(a), cooldown = user(0.5s))]
 pub async fn aliases(ctx: Context<'_>, #[rest] place: Option<String>) -> Result<(), Error> {
     let preset = game(ctx)?.preset().await;
-    let one = &preset.wording.noun.one;
+    let (one, many) = (&preset.wording.noun.one, &preset.wording.noun.many);
     let embed = match place {
-        None => say!(red "Name a {one}: `!a <{one}>`."),
+        None => say!(red "Please provide a {one} to look up. Use `!regions` to see all {many}."),
         Some(place) => {
             let regions = preset.regions();
             match regions.resolve(&place) {
-                None => say!(red "No {one} is called that. `!regions` lists them."),
+                None => say!(red "Invalid {one}. Use `!regions` to see all {many}."),
                 Some(id) => {
                     let name = &regions[id].name;
                     let others = regions[id].aliases.join(", ");

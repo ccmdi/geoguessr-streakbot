@@ -8,7 +8,7 @@ pub struct Setup {
     pub format: Format,
 }
 
-/// What a player's words choose, to play or to look at: any of a map, a mode and a format.
+/// The map, mode and format a player typed, if any.
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct Choice {
     pub map: Option<Map>,
@@ -16,15 +16,15 @@ pub struct Choice {
     pub format: Option<Format>,
 }
 
-/// A word that was to name a map, a mode or a format and names none.
+/// A word that isn't a map, mode or format.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, thiserror::Error)]
-#[error("Nothing is called `{0}`. `!play` lists the maps.")]
+#[error("Invalid map, mode or format: `{0}`. Use `!play` to see available maps.")]
 pub struct Unread<'t>(pub &'t str);
 
 impl Choice {
-    /// Reads a player's words in any order: each is a map (the longest run of words naming one), a mode or a format,
-    /// and `map:`, `mode:` or `format:` before a word forces the reading, refusing a word that then names none. The
-    /// first of each wins. Returns the choice with the words that name nothing, in order.
+    /// Parses words in any order. Map names can be several words, and the longest match wins. `map:`, `mode:` or `format:`
+    /// forces how a word is read, and fails if it doesn't match. If there are two of something, the first is used.
+    /// Also returns the words that didn't match anything.
     pub fn read<'t>(
         words: impl IntoIterator<Item = &'t str>,
         maps: &Maps,
@@ -70,14 +70,14 @@ impl Choice {
         Ok((choice, rest))
     }
 
-    /// Reads words that must all name something.
+    /// Same as `read`, but fails if any word doesn't match.
     pub fn exactly<'t>(words: impl IntoIterator<Item = &'t str>, maps: &Maps) -> Result<Choice, Unread<'t>> {
         let (choice, rest) = Choice::read(words, maps)?;
         rest.first().map_or(Ok(choice), |word| Err(Unread(word)))
     }
 }
 
-/// The map named by `first` and the most of the words after it, with how many of those it took.
+/// The map with the longest name starting at `first`, and how many of the words after it were used.
 fn longest<'m>(maps: &'m Maps, first: &str, after: &[&str]) -> Option<(&'m Map, usize)> {
     (0..=after.len()).rev().find_map(|more| {
         let name = [first]
@@ -100,7 +100,7 @@ impl Setup {
         }
     }
 
-    /// Whether a channel can play it: a map covering one region has no streak.
+    /// Maps that cover one region can't be played as a streak.
     pub fn playable(&self) -> bool {
         self.map.plays(self.format)
     }
@@ -199,7 +199,7 @@ mod tests {
         let unread = Choice::read(["mode:Moving"], &maps).unwrap_err();
         assert_eq!(
             unread.to_string(),
-            "Nothing is called `mode:Moving`. `!play` lists the maps."
+            "Invalid map, mode or format: `mode:Moving`. Use `!play` to see available maps."
         );
     }
 

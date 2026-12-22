@@ -39,11 +39,11 @@ impl Region {
 pub enum AliasError {
     #[error("alias is empty")]
     Empty,
-    #[error("alias already names {0:?}")]
+    #[error("alias is already used by {0:?}")]
     Taken(RegionId),
-    #[error("no region is called that")]
+    #[error("unknown region")]
     Unknown,
-    #[error("the alias could not be saved: {0}")]
+    #[error("failed to save the alias: {0}")]
     Unsaved(#[from] std::io::Error),
 }
 
@@ -59,7 +59,7 @@ pub struct Regions {
     by_wikidata: HashMap<String, RegionId>,
 }
 
-/// How every name is compared: trimmed and lowercased.
+/// Names are trimmed and lowercased before they're compared.
 pub(crate) fn normalize(text: &str) -> String {
     text.trim().to_lowercase()
 }
@@ -194,11 +194,11 @@ mod tests {
         let twice = |json: &str| Regions::parse(json).unwrap_err().to_string();
         assert_eq!(
             twice(r#"[{"id": "a", "name": "One", "aliases": ["x"]}, {"id": "b", "name": "Two", "aliases": [" X "]}]"#),
-            r#""x" names two regions"#
+            r#""x" is used by two regions"#
         );
         assert_eq!(
             twice(r#"[{"id": "a", "name": "One"}, {"id": "a", "name": "Two"}]"#),
-            r#""a" names two regions"#
+            r#""a" is used by two regions"#
         );
         assert!(twice(r#"[{"id": "a", "name": "One", "capital": "x"}]"#).contains("unknown field `capital`"));
     }

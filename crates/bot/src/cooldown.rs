@@ -6,8 +6,8 @@ use crate::access::Permission;
 use crate::data::{Context, Error};
 use crate::reply::Reaction;
 
-/// A command's rate limit: one use per `per`, counted per user or per channel. Admins are never held back,
-/// and a refused use gets an hourglass reaction. Declare it with `#[command(cooldown = user(1s))]`.
+/// A command's rate limit: one use per `per`, counted per user or per channel. Admins skip it,
+/// and everyone else gets an hourglass reaction. Declare it with `#[command(cooldown = user(1s))]`.
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Cooldown {
     per: Duration,

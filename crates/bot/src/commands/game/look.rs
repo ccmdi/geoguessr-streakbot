@@ -9,7 +9,7 @@ use crate::reply::{Reaction, say};
 #[command(alias(c), cooldown = user(1s))]
 pub async fn compass(ctx: Context<'_>) -> Result<(), Error> {
     let Some(prepared) = game(ctx)?.prepared().await else {
-        say!(ctx, "No round right now.");
+        say!(ctx, "No active round!");
         return Ok(());
     };
     let png = streakbot_geo::compass(prepared.round.pano.look(&prepared.round.view).heading).await?;
@@ -25,7 +25,7 @@ pub async fn antenna(ctx: Context<'_>) -> Result<(), Error> {
         return Ok(());
     }
     let Some(prepared) = game.prepared().await else {
-        say!(ctx, "No round right now.");
+        say!(ctx, "No active round!");
         return Ok(());
     };
     let renderer = &ctx.data().round_maker.renderer;

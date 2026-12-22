@@ -23,17 +23,17 @@ pub use round::Round;
 pub enum GeoError {
     #[error(transparent)]
     Net(#[from] streakbot_net::Error),
-    #[error("a response without {0}")]
+    #[error("response is missing {0}")]
     Shape(&'static str),
     #[error("{0} has no usable API key")]
     Unauthorized(&'static str),
     #[error("no region matches {0}")]
     Unresolved(String),
-    #[error("no provider is called {0}")]
+    #[error("unknown provider {0}")]
     UnknownProvider(String),
-    #[error("image: {0}")]
+    #[error("image error: {0}")]
     Image(String),
-    #[error("render worker died: {0}")]
+    #[error("render task failed: {0}")]
     Worker(#[from] tokio::task::JoinError),
 }
 

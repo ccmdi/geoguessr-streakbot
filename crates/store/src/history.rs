@@ -188,7 +188,7 @@ SELECT number, players, overall, within_team FROM ranked WHERE id = :run";
 
 impl ChannelHistory {
     /// Records a settled round: the guess that settled it, in the open run it counts in (opening one if needed), and
-    /// the count the channel shows after it. Answers the run the round closed, if it closed one.
+    /// the count the channel shows after it. Returns the run if the round ended it.
     #[tracing::instrument(err, skip_all, fields(channel = %self.channel))]
     pub async fn log(&self, record: GuessRecord) -> Result<Option<RunId>> {
         let channel = self.channel;

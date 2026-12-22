@@ -134,7 +134,7 @@ impl Map {
             .chain(self.aliases.iter().map(String::as_str))
     }
 
-    /// Whether a channel on the map can play `format`: a map covering one region has nothing to name, so no streak.
+    /// Maps that cover one region can't be played as a streak, since there's only one answer.
     pub fn plays(&self, format: Format) -> bool {
         format != Format::Streak || self.region.is_none()
     }
@@ -364,7 +364,7 @@ mod tests {
         let problem = |text: &str| parse(text).unwrap_err().problem.to_string();
         assert_eq!(
             problem(&covering.replace("\"one\"", "\"tula\"")),
-            r#""tula" names two maps"#
+            r#""tula" is used by two maps"#
         );
         assert_eq!(
             problem(&covering.replace("region = \"RU-TUL\"", "region = \"RU-XX\"")),
@@ -372,11 +372,11 @@ mod tests {
         );
         assert_eq!(
             problem(&covering.replace("format = \"hedge\"", "format = \"streak\"")),
-            r#""Second Map" covers one region, so it cannot be played as a streak"#
+            r#""Second Map" only covers one region, so it can't be played as a streak"#
         );
         assert_eq!(
             problem(&covering.replace("format = \"hedge\"\n", "")),
-            r#""Second Map" covers one region, so it cannot be played as a streak"#
+            r#""Second Map" only covers one region, so it can't be played as a streak"#
         );
     }
 
@@ -385,25 +385,29 @@ mod tests {
         let problem = |text: &str| parse(text).unwrap_err().problem.to_string();
         assert!(problem(&TWO.replace("\"yandex\"", "\"bing\"")).contains("unknown variant `bing`"));
         assert!(
-            problem(&TWO.replace("\"one\"", "\"one\", \"NM\"")).contains(r#""nm" is a mode, so it cannot name a map"#)
+            problem(&TWO.replace("\"one\"", "\"one\", \"NM\""))
+                .contains(r#""nm" is a mode, so a map can't use it as a name"#)
         );
         assert_eq!(
             problem(&TWO.replace("\"one\"", "\"Game\"")),
-            r#""game" is a format, so it cannot name a map"#
+            r#""game" is a format, so a map can't use it as a name"#
         );
         assert!(problem(&TWO.replace("\"hedge\"", "\"bet\"")).contains("unknown variant `bet`"));
         assert_eq!(
             problem(&TWO.replace("\"one\"", "\"Second\"")),
-            r#""second" names two maps"#
+            r#""second" is used by two maps"#
         );
-        assert_eq!(problem(&TWO.replace("\"bbb\"", "\"aaa\"")), r#""aaa" names two maps"#);
+        assert_eq!(
+            problem(&TWO.replace("\"bbb\"", "\"aaa\"")),
+            r#""aaa" is used by two maps"#
+        );
         assert_eq!(
             problem(&TWO.replace("default = \"second\"", "default = \"third\"")),
-            r#"the default map "third" is not listed"#
+            r#"the default map "third" doesn't exist"#
         );
         assert_eq!(
             problem(&TWO.replacen("\"russia\"", "\"narnia\"", 1)),
-            r#"no preset is called "narnia""#
+            r#"no preset named "narnia""#
         );
         assert!(problem(&TWO.replace("provider = \"google\"", "")).contains("missing field `provider`"));
     }
@@ -433,10 +437,13 @@ mod tests {
         );
         assert_eq!(
             problem(&stolen),
-            r#"the board "second map" is named after a map on another board"#
+            r#"the board "second map" has the same name as a map on another board"#
         );
         let reserved = TWO.replacen("preset = \"russia\"\n", "preset = \"russia\"\nboard = \"hedge\"\n", 1);
-        assert_eq!(problem(&reserved), r#""hedge" is a format, so it cannot name a map"#);
+        assert_eq!(
+            problem(&reserved),
+            r#""hedge" is a format, so a map can't use it as a name"#
+        );
     }
 
     #[test]
@@ -503,6 +510,6 @@ mod tests {
             .unwrap_err()
             .problem
             .to_string();
-        assert!(problem.starts_with("no backdrop at ") && problem.ends_with("atlantis.jpg"));
+        assert!(problem.starts_with("backdrop not found: ") && problem.ends_with("atlantis.jpg"));
     }
 }

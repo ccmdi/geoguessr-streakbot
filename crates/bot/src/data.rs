@@ -10,7 +10,6 @@ use crate::cooldown::Cooldowns;
 use crate::discord_users::DiscordUsers;
 use crate::game::{ChannelGame, RoundMaker};
 
-/// Everything commands share: the database, the maps and their presets, the live channels, and who players are.
 pub struct Data {
     pub store: Store,
     pub maps: Maps,

@@ -216,7 +216,7 @@ impl TextStyle {
         String::new()
     }
 
-    /// Draws `text` with its baseline starting at `[x, y]` on an opaque canvas; answers where the pen stops.
+    /// Draws `text` with its baseline starting at `[x, y]` on an opaque canvas. Returns where the text ends.
     pub fn draw(&self, canvas: &mut Pixmap, text: &str, [x, y]: [f32; 2]) -> f32 {
         let line = self.set(text);
         let [r, g, b, a] = self.color;

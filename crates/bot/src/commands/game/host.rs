@@ -55,7 +55,7 @@ pub async fn play(ctx: Context<'_>, #[rest] words: Option<String>) -> Result<(),
     change(ctx, Event::Reset(Reset::Switch(choice))).await
 }
 
-/// Every map outside a series by name, then a line per series on how to pick one of its maps.
+/// Lists every map, with each series collapsed into one line.
 fn listing(maps: &Maps) -> String {
     let mut lines = Vec::new();
     let mut series: Vec<(&str, Vec<&Map>)> = Vec::new();
